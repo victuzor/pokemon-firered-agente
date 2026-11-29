@@ -1,0 +1,10 @@
+**
+!Dockerfile
+!agente/
+!agente/**
+!tools/
+!tools/preparar.py
+!build/
+!build/archives/
+!build/archives/*.tar.gz
+

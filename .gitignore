@@ -1,0 +1,8 @@
+build/
+output/
+.venv/
+__pycache__/
+*.gba
+*.sav
+*.ss[0-9]
+
