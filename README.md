@@ -2,7 +2,7 @@
 
 O agente sai do quarto em Pallet e tenta derrotar o rival na entrada da Ponte Nugget, em Cerulean. Testamos se adaptar o preparo depois de uma derrota ajuda a completar a jornada.
 
-**[Relatório final em PDF](jornadas/Relatorio.pdf)** · [Código do agente](jornadas/agente) · [Como executar](jornadas/README.md) · [Resultados das 24 partidas](jornadas/evidencias/sprint-4/jornadas/resumo.csv)
+**[Assistir à apresentação no YouTube](https://youtu.be/cXZ4pZ3Amws)** · **[Relatório final em PDF](jornadas/Relatorio.pdf)** · [Código do agente](jornadas/agente) · [Como executar](jornadas/README.md) · [Resultados das 24 partidas](jornadas/evidencias/sprint-4/jornadas/resumo.csv)
 
 ## Experimento final
 
