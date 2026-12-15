@@ -1,0 +1,4 @@
+inicial,variacao,memoria,interrupcao_original,quadros_originais,sha256_prefixo_reexecutado,resultado_reexecucao,quadros_reexecucao,motivo_final
+bulbasaur,v3,com,A interface não chegou a seleção de golpe.,211388,11e565a95881ae50e9d0b02aa1d164b50e31fd4a3f5a90e916ad88ed1395c5ee,ok,386178,
+bulbasaur,v3,sem,A interface não chegou a seleção de golpe.,211388,11e565a95881ae50e9d0b02aa1d164b50e31fd4a3f5a90e916ad88ed1395c5ee,ok,507261,
+squirtle,v3,com,A interface não chegou a seleção de golpe.,306105,64c56ac1e6cb823ca3a3000804abf5939d4e4fef249e5b11c5d30163581249f3,ok,503301,

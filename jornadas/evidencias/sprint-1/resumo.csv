@@ -1,0 +1,5 @@
+inicial,variante,resultado,especie_observada,especie_id,nivel,quarto,terreo,pallet,carvalho,laboratorio,bola,recebido,botoes_desde_quarto,passos_confirmados,bloqueios_e_replanejamentos,erro
+bulbasaur,original,ok,bulbasaur,1,5,5112,5462,5839,6375,9951,10137,10761,188,38,1,
+charmander,original,ok,charmander,4,5,5112,5462,5839,6375,9951,10179,10779,189,40,1,
+squirtle,original,ok,squirtle,7,5,5112,5462,5839,6375,9951,10158,10734,187,39,1,
+pikachu,pikachu,ok,pikachu,25,5,5112,5462,5839,6375,9951,10179,10419,174,40,1,

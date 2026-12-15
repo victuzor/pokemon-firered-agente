@@ -1,0 +1,1149 @@
+quadro,evento,mapa,x,y,especie,alvo_nivel,equipe,hp,dinheiro,pokebolas,pocoes,detalhe
+5112,quarto,4:1,6,6,,,,,3000,0,0,
+5133,passo,4:1,6,6,,,,,3000,0,0,"quarto (6, 6) RIGHT parado 1.00 0.50"
+5154,passo,4:1,7,6,,,,,3000,0,0,"quarto (6, 6) RIGHT andou 0.50 1.00"
+5175,passo,4:1,7,6,,,,,3000,0,0,"quarto (7, 6) UP parado 1.00 0.56"
+5196,passo,4:1,7,5,,,,,3000,0,0,"quarto (7, 6) UP andou 0.56 0.99"
+5217,passo,4:1,7,4,,,,,3000,0,0,"quarto (7, 5) UP andou 0.48 0.99"
+5238,passo,4:1,7,4,,,,,3000,0,0,"quarto (7, 4) RIGHT parado 1.00 0.55"
+5259,passo,4:1,8,4,,,,,3000,0,0,"quarto (7, 4) RIGHT andou 0.55 1.00"
+5280,passo,4:1,9,4,,,,,3000,0,0,"quarto (8, 4) RIGHT andou 0.61 1.00"
+5301,passo,4:1,10,4,,,,,3000,0,0,"quarto (9, 4) RIGHT andou 0.64 1.00"
+5322,passo,4:1,10,4,,,,,3000,0,0,"quarto (10, 4) UP parado 1.00 0.56"
+5343,passo,4:1,10,3,,,,,3000,0,0,"quarto (10, 4) UP andou 0.56 0.99"
+5364,passo,4:1,10,2,,,,,3000,0,0,"quarto (10, 3) UP andou 0.54 0.99"
+5462,terreo,PalletTown_PlayersHouse_1F,10,2,,,,,3000,0,0,
+5483,passo,PalletTown_PlayersHouse_1F,10,2,,,,,3000,0,0,"casa (10, 2) DOWN parado 1.00 0.46"
+5504,passo,PalletTown_PlayersHouse_1F,10,3,,,,,3000,0,0,"casa (10, 2) DOWN andou 0.46 1.00"
+5525,passo,PalletTown_PlayersHouse_1F,10,4,,,,,3000,0,0,"casa (10, 3) DOWN andou 0.49 1.00"
+5546,passo,PalletTown_PlayersHouse_1F,10,5,,,,,3000,0,0,"casa (10, 4) DOWN andou 0.49 1.00"
+5567,passo,PalletTown_PlayersHouse_1F,10,6,,,,,3000,0,0,"casa (10, 5) DOWN andou 0.52 1.00"
+5588,passo,PalletTown_PlayersHouse_1F,10,7,,,,,3000,0,0,"casa (10, 6) DOWN andou 0.62 1.00"
+5609,passo,PalletTown_PlayersHouse_1F,10,8,,,,,3000,0,0,"casa (10, 7) DOWN andou 0.63 1.00"
+5630,passo,PalletTown_PlayersHouse_1F,10,8,,,,,3000,0,0,"casa (10, 8) LEFT parado 1.00 0.74"
+5651,passo,PalletTown_PlayersHouse_1F,9,8,,,,,3000,0,0,"casa (10, 8) LEFT andou 0.74 1.00"
+5672,passo,PalletTown_PlayersHouse_1F,8,8,,,,,3000,0,0,"casa (9, 8) LEFT andou 0.72 1.00"
+5693,passo,PalletTown_PlayersHouse_1F,7,8,,,,,3000,0,0,"casa (8, 8) LEFT andou 0.68 1.00"
+5714,passo,PalletTown_PlayersHouse_1F,6,8,,,,,3000,0,0,"casa (7, 8) LEFT andou 0.65 1.00"
+5735,passo,PalletTown_PlayersHouse_1F,5,8,,,,,3000,0,0,"casa (6, 8) LEFT andou 0.68 1.00"
+5756,passo,PalletTown_PlayersHouse_1F,4,8,,,,,3000,0,0,"casa (5, 8) LEFT andou 0.70 1.00"
+5839,pallet,PalletTown,6,8,,,,,3000,0,0,
+5860,passo,PalletTown,6,8,,,,,3000,0,0,"pallet (6, 8) RIGHT transicao 0.60 0.28"
+5913,passo,PalletTown,6,8,,,,,3000,0,0,"pallet (6, 8) RIGHT parado 1.00 0.44"
+5913,replanejamento,PalletTown,6,8,,,,,3000,0,0,"pallet (6, 8) -> (7, 8)"
+5934,passo,PalletTown,6,8,,,,,3000,0,0,"pallet (6, 8) DOWN parado 0.97 0.61"
+5955,passo,PalletTown,6,9,,,,,3000,0,0,"pallet (6, 8) DOWN andou 0.61 1.00"
+5976,passo,PalletTown,6,9,,,,,3000,0,0,"pallet (6, 9) RIGHT parado 1.00 0.48"
+5997,passo,PalletTown,7,9,,,,,3000,0,0,"pallet (6, 9) RIGHT andou 0.48 1.00"
+6018,passo,PalletTown,7,9,,,,,3000,0,0,"pallet (7, 9) UP parado 1.00 0.63"
+6039,passo,PalletTown,7,8,,,,,3000,0,0,"pallet (7, 9) UP andou 0.64 0.99"
+6060,passo,PalletTown,7,8,,,,,3000,0,0,"pallet (7, 8) RIGHT parado 1.00 0.45"
+6081,passo,PalletTown,8,8,,,,,3000,0,0,"pallet (7, 8) RIGHT andou 0.46 1.00"
+6102,passo,PalletTown,9,8,,,,,3000,0,0,"pallet (8, 8) RIGHT andou 0.48 1.00"
+6123,passo,PalletTown,10,8,,,,,3000,0,0,"pallet (9, 8) RIGHT andou 0.53 1.00"
+6144,passo,PalletTown,10,8,,,,,3000,0,0,"pallet (10, 8) UP parado 1.00 0.45"
+6165,passo,PalletTown,10,7,,,,,3000,0,0,"pallet (10, 8) UP andou 0.45 0.99"
+6186,passo,PalletTown,10,6,,,,,3000,0,0,"pallet (10, 7) UP andou 0.36 0.99"
+6207,passo,PalletTown,10,5,,,,,3000,0,0,"pallet (10, 6) UP andou 0.39 0.99"
+6228,passo,PalletTown,10,4,,,,,3000,0,0,"pallet (10, 5) UP andou 0.32 0.99"
+6249,passo,PalletTown,10,3,,,,,3000,0,0,"pallet (10, 4) UP andou 0.30 0.99"
+6270,passo,PalletTown,10,2,,,,,3000,0,0,"pallet (10, 3) UP andou 0.26 0.99"
+6291,passo,PalletTown,10,2,,,,,3000,0,0,"pallet (10, 2) RIGHT parado 1.00 0.47"
+6312,passo,PalletTown,11,2,,,,,3000,0,0,"pallet (10, 2) RIGHT andou 0.47 1.00"
+6333,passo,PalletTown,12,2,,,,,3000,0,0,"pallet (11, 2) RIGHT andou 0.48 1.00"
+6354,passo,PalletTown,12,2,,,,,3000,0,0,"pallet (12, 2) UP parado 1.00 0.22"
+6375,passo,PalletTown,12,1,,,,,3000,0,0,"pallet (12, 2) UP andou 0.23 0.99"
+6375,carvalho,PalletTown,12,1,,,,,3000,0,0,
+9951,laboratorio,PalletTown_ProfessorOaksLab,6,4,,,,,3000,0,0,
+9972,passo,PalletTown_ProfessorOaksLab,6,4,,,,,3000,0,0,"laboratorio (6, 4) RIGHT parado 1.00 0.60"
+9993,passo,PalletTown_ProfessorOaksLab,7,4,,,,,3000,0,0,"laboratorio (6, 4) RIGHT andou 0.60 1.00"
+10014,passo,PalletTown_ProfessorOaksLab,7,4,,,,,3000,0,0,"laboratorio (7, 4) DOWN parado 1.00 0.39"
+10035,passo,PalletTown_ProfessorOaksLab,7,5,,,,,3000,0,0,"laboratorio (7, 4) DOWN andou 0.39 1.00"
+10056,passo,PalletTown_ProfessorOaksLab,7,5,,,,,3000,0,0,"laboratorio (7, 5) RIGHT parado 1.00 0.69"
+10077,passo,PalletTown_ProfessorOaksLab,8,5,,,,,3000,0,0,"laboratorio (7, 5) RIGHT andou 0.69 1.00"
+10098,passo,PalletTown_ProfessorOaksLab,9,5,,,,,3000,0,0,"laboratorio (8, 5) RIGHT andou 0.73 1.00"
+10158,bola,PalletTown_ProfessorOaksLab,9,5,,,,,3000,0,0,9
+10734,recebido,PalletTown_ProfessorOaksLab,9,5,7,,7:Nv5,19/19,3000,0,0,
+11908,passo_campo,PalletTown_ProfessorOaksLab,9,6,,,7:Nv5,19/19,3000,0,0,DOWN
+11908,mapa_visitado,PalletTown_ProfessorOaksLab,9,6,,,7:Nv5,19/19,3000,0,0,PalletTown_ProfessorOaksLab
+11943,passo_campo,PalletTown_ProfessorOaksLab,9,7,,,7:Nv5,19/19,3000,0,0,DOWN
+12013,passo_campo,PalletTown_ProfessorOaksLab,8,7,,,7:Nv5,19/19,3000,0,0,LEFT
+12048,passo_campo,PalletTown_ProfessorOaksLab,7,7,,,7:Nv5,19/19,3000,0,0,LEFT
+15106,batalha_iniciada,PalletTown_ProfessorOaksLab,7,8,1,5,7:Nv5,19/19,3000,0,0,treinador
+15124,golpe,PalletTown_ProfessorOaksLab,7,8,1,5,7:Nv5,19/19,3000,0,0,33 (dano esperado)
+15862,golpe,PalletTown_ProfessorOaksLab,7,8,1,5,7:Nv5,16/19,3000,0,0,33 (dano esperado)
+16432,golpe,PalletTown_ProfessorOaksLab,7,8,1,5,7:Nv5,13/19,3000,0,0,33 (dano esperado)
+16870,golpe,PalletTown_ProfessorOaksLab,7,8,1,5,7:Nv5,10/19,3000,0,0,33 (dano esperado)
+18922,batalha_encerrada,PalletTown_ProfessorOaksLab,7,8,1,,7:Nv6,12/21,3080,0,0,vitoria
+19450,passo_campo,PalletTown_ProfessorOaksLab,7,8,,,7:Nv6,21/21,3080,0,0,DOWN
+19485,passo_campo,PalletTown_ProfessorOaksLab,7,9,,,7:Nv6,21/21,3080,0,0,DOWN
+19520,passo_campo,PalletTown_ProfessorOaksLab,7,10,,,7:Nv6,21/21,3080,0,0,DOWN
+19555,passo_campo,PalletTown_ProfessorOaksLab,7,11,,,7:Nv6,21/21,3080,0,0,DOWN
+19590,passo_campo,PalletTown_ProfessorOaksLab,7,12,,,7:Nv6,21/21,3080,0,0,DOWN
+19660,passo_campo,PalletTown_ProfessorOaksLab,6,12,,,7:Nv6,21/21,3080,0,0,LEFT
+19862,passo_campo,PalletTown,16,14,,,7:Nv6,21/21,3080,0,0,DOWN
+19862,transicao,PalletTown,16,14,,,7:Nv6,21/21,3080,0,0,PalletTown_ProfessorOaksLab -> PalletTown
+19862,mapa_visitado,PalletTown,16,14,,,7:Nv6,21/21,3080,0,0,PalletTown
+19932,passo_campo,PalletTown,15,14,,,7:Nv6,21/21,3080,0,0,LEFT
+19967,passo_campo,PalletTown,14,14,,,7:Nv6,21/21,3080,0,0,LEFT
+20002,passo_campo,PalletTown,13,14,,,7:Nv6,21/21,3080,0,0,LEFT
+20037,passo_campo,PalletTown,12,14,,,7:Nv6,21/21,3080,0,0,LEFT
+20107,passo_campo,PalletTown,12,13,,,7:Nv6,21/21,3080,0,0,UP
+20142,passo_campo,PalletTown,12,12,,,7:Nv6,21/21,3080,0,0,UP
+20177,passo_campo,PalletTown,12,11,,,7:Nv6,21/21,3080,0,0,UP
+20212,passo_campo,PalletTown,12,10,,,7:Nv6,21/21,3080,0,0,UP
+20247,passo_campo,PalletTown,12,9,,,7:Nv6,21/21,3080,0,0,UP
+20282,passo_campo,PalletTown,12,8,,,7:Nv6,21/21,3080,0,0,UP
+20317,passo_campo,PalletTown,12,7,,,7:Nv6,21/21,3080,0,0,UP
+20352,passo_campo,PalletTown,12,6,,,7:Nv6,21/21,3080,0,0,UP
+20387,passo_campo,PalletTown,12,5,,,7:Nv6,21/21,3080,0,0,UP
+20422,passo_campo,PalletTown,12,4,,,7:Nv6,21/21,3080,0,0,UP
+20457,passo_campo,PalletTown,12,3,,,7:Nv6,21/21,3080,0,0,UP
+20527,replanejamento,PalletTown,12,3,,,7:Nv6,21/21,3080,0,0,"PalletTown (12, 3) UP"
+20597,passo_campo,PalletTown,13,3,,,7:Nv6,21/21,3080,0,0,RIGHT
+21171,passo_campo,PalletTown,13,2,,,7:Nv6,21/21,3080,0,0,UP
+21241,passo_campo,PalletTown,13,1,,,7:Nv6,21/21,3080,0,0,UP
+21276,passo_campo,PalletTown,13,0,,,7:Nv6,21/21,3080,0,0,UP
+21311,passo_campo,Route1,13,39,,,7:Nv6,21/21,3080,0,0,UP
+21311,transicao,Route1,13,39,,,7:Nv6,21/21,3080,0,0,PalletTown -> Route1
+21311,mapa_visitado,Route1,13,39,,,7:Nv6,21/21,3080,0,0,Route1
+21346,passo_campo,Route1,13,38,,,7:Nv6,21/21,3080,0,0,UP
+21381,passo_campo,Route1,13,37,,,7:Nv6,21/21,3080,0,0,UP
+21416,passo_campo,Route1,13,36,,,7:Nv6,21/21,3080,0,0,UP
+21451,passo_campo,Route1,13,35,,,7:Nv6,21/21,3080,0,0,UP
+21486,passo_campo,Route1,13,34,,,7:Nv6,21/21,3080,0,0,UP
+21521,passo_campo,Route1,13,33,,,7:Nv6,21/21,3080,0,0,UP
+21556,passo_campo,Route1,13,32,,,7:Nv6,21/21,3080,0,0,UP
+21626,passo_campo,Route1,12,32,,,7:Nv6,21/21,3080,0,0,LEFT
+21661,passo_campo,Route1,11,32,,,7:Nv6,21/21,3080,0,0,LEFT
+21696,passo_campo,Route1,10,32,,,7:Nv6,21/21,3080,0,0,LEFT
+21731,passo_campo,Route1,9,32,,,7:Nv6,21/21,3080,0,0,LEFT
+21766,passo_campo,Route1,8,32,,,7:Nv6,21/21,3080,0,0,LEFT
+21836,passo_campo,Route1,8,31,,,7:Nv6,21/21,3080,0,0,UP
+21871,passo_campo,Route1,8,30,,,7:Nv6,21/21,3080,0,0,UP
+21906,passo_campo,Route1,8,29,,,7:Nv6,21/21,3080,0,0,UP
+21941,passo_campo,Route1,8,28,,,7:Nv6,21/21,3080,0,0,UP
+21976,passo_campo,Route1,8,27,,,7:Nv6,21/21,3080,0,0,UP
+22046,passo_campo,Route1,9,27,,,7:Nv6,21/21,3080,0,0,RIGHT
+22081,passo_campo,Route1,10,27,,,7:Nv6,21/21,3080,0,0,RIGHT
+22116,passo_campo,Route1,11,27,,,7:Nv6,21/21,3080,0,0,RIGHT
+22151,passo_campo,Route1,12,27,,,7:Nv6,21/21,3080,0,0,RIGHT
+22726,batalha_iniciada,Route1,12,27,16,3,7:Nv6,21/21,3080,0,0,selvagem
+22744,golpe,Route1,12,27,16,3,7:Nv6,21/21,3080,0,0,33 (dano esperado)
+23182,golpe,Route1,12,27,16,3,7:Nv6,18/21,3080,0,0,33 (dano esperado)
+23752,golpe,Route1,12,27,16,3,7:Nv6,11/21,3080,0,0,33 (dano esperado)
+24376,batalha_encerrada,Route1,12,27,16,,7:Nv6,11/21,3080,0,0,vitoria
+24447,passo_campo,Route1,12,26,,,7:Nv6,11/21,3080,0,0,UP
+24482,passo_campo,Route1,12,25,,,7:Nv6,11/21,3080,0,0,UP
+24517,passo_campo,Route1,12,24,,,7:Nv6,11/21,3080,0,0,UP
+24552,passo_campo,Route1,12,23,,,7:Nv6,11/21,3080,0,0,UP
+24587,passo_campo,Route1,12,22,,,7:Nv6,11/21,3080,0,0,UP
+24622,passo_campo,Route1,12,21,,,7:Nv6,11/21,3080,0,0,UP
+24692,passo_campo,Route1,11,21,,,7:Nv6,11/21,3080,0,0,LEFT
+24727,passo_campo,Route1,10,21,,,7:Nv6,11/21,3080,0,0,LEFT
+24797,passo_campo,Route1,10,20,,,7:Nv6,11/21,3080,0,0,UP
+24832,passo_campo,Route1,10,19,,,7:Nv6,11/21,3080,0,0,UP
+24867,passo_campo,Route1,10,18,,,7:Nv6,11/21,3080,0,0,UP
+24902,passo_campo,Route1,10,17,,,7:Nv6,11/21,3080,0,0,UP
+24972,passo_campo,Route1,11,17,,,7:Nv6,11/21,3080,0,0,RIGHT
+25007,passo_campo,Route1,12,17,,,7:Nv6,11/21,3080,0,0,RIGHT
+25042,passo_campo,Route1,13,17,,,7:Nv6,11/21,3080,0,0,RIGHT
+25077,passo_campo,Route1,14,17,,,7:Nv6,11/21,3080,0,0,RIGHT
+25112,passo_campo,Route1,15,17,,,7:Nv6,11/21,3080,0,0,RIGHT
+25147,passo_campo,Route1,16,17,,,7:Nv6,11/21,3080,0,0,RIGHT
+25217,passo_campo,Route1,16,16,,,7:Nv6,11/21,3080,0,0,UP
+25252,passo_campo,Route1,16,15,,,7:Nv6,11/21,3080,0,0,UP
+25839,batalha_iniciada,Route1,16,14,16,2,7:Nv6,11/21,3080,0,0,selvagem
+25857,golpe,Route1,16,14,16,2,7:Nv6,11/21,3080,0,0,33 (dano esperado)
+26379,golpe,Route1,16,14,16,2,7:Nv6,8/21,3080,0,0,33 (dano esperado)
+26829,golpe,Route1,16,14,16,2,7:Nv6,5/21,3080,0,0,33 (dano esperado)
+27873,batalha_encerrada,Route1,16,14,16,,7:Nv7,7/23,3080,0,0,vitoria
+27909,passo_campo,Route1,16,14,,,7:Nv7,7/23,3080,0,0,UP
+27979,passo_campo,Route1,15,14,,,7:Nv7,7/23,3080,0,0,LEFT
+28049,passo_campo,Route1,15,13,,,7:Nv7,7/23,3080,0,0,UP
+28084,passo_campo,Route1,15,12,,,7:Nv7,7/23,3080,0,0,UP
+28119,passo_campo,Route1,15,11,,,7:Nv7,7/23,3080,0,0,UP
+28189,passo_campo,Route1,16,11,,,7:Nv7,7/23,3080,0,0,RIGHT
+28259,passo_campo,Route1,16,10,,,7:Nv7,7/23,3080,0,0,UP
+28294,passo_campo,Route1,16,9,,,7:Nv7,7/23,3080,0,0,UP
+28329,passo_campo,Route1,16,8,,,7:Nv7,7/23,3080,0,0,UP
+28364,passo_campo,Route1,16,7,,,7:Nv7,7/23,3080,0,0,UP
+28399,passo_campo,Route1,16,6,,,7:Nv7,7/23,3080,0,0,UP
+28434,passo_campo,Route1,16,5,,,7:Nv7,7/23,3080,0,0,UP
+28469,passo_campo,Route1,16,4,,,7:Nv7,7/23,3080,0,0,UP
+28504,passo_campo,Route1,16,3,,,7:Nv7,7/23,3080,0,0,UP
+28539,passo_campo,Route1,16,2,,,7:Nv7,7/23,3080,0,0,UP
+28609,passo_campo,Route1,15,2,,,7:Nv7,7/23,3080,0,0,LEFT
+28644,passo_campo,Route1,14,2,,,7:Nv7,7/23,3080,0,0,LEFT
+28679,passo_campo,Route1,13,2,,,7:Nv7,7/23,3080,0,0,LEFT
+28749,passo_campo,Route1,13,1,,,7:Nv7,7/23,3080,0,0,UP
+28784,passo_campo,Route1,13,0,,,7:Nv7,7/23,3080,0,0,UP
+28819,passo_campo,ViridianCity,25,39,,,7:Nv7,7/23,3080,0,0,UP
+28819,transicao,ViridianCity,25,39,,,7:Nv7,7/23,3080,0,0,Route1 -> ViridianCity
+28819,mapa_visitado,ViridianCity,25,39,,,7:Nv7,7/23,3080,0,0,ViridianCity
+28854,passo_campo,ViridianCity,25,38,,,7:Nv7,7/23,3080,0,0,UP
+28889,passo_campo,ViridianCity,25,37,,,7:Nv7,7/23,3080,0,0,UP
+28924,passo_campo,ViridianCity,25,36,,,7:Nv7,7/23,3080,0,0,UP
+28959,passo_campo,ViridianCity,25,35,,,7:Nv7,7/23,3080,0,0,UP
+28994,passo_campo,ViridianCity,25,34,,,7:Nv7,7/23,3080,0,0,UP
+29029,passo_campo,ViridianCity,25,33,,,7:Nv7,7/23,3080,0,0,UP
+29064,passo_campo,ViridianCity,25,32,,,7:Nv7,7/23,3080,0,0,UP
+29099,passo_campo,ViridianCity,25,31,,,7:Nv7,7/23,3080,0,0,UP
+29169,passo_campo,ViridianCity,24,31,,,7:Nv7,7/23,3080,0,0,LEFT
+29204,passo_campo,ViridianCity,23,31,,,7:Nv7,7/23,3080,0,0,LEFT
+29239,passo_campo,ViridianCity,22,31,,,7:Nv7,7/23,3080,0,0,LEFT
+29309,passo_campo,ViridianCity,22,30,,,7:Nv7,7/23,3080,0,0,UP
+29344,passo_campo,ViridianCity,22,29,,,7:Nv7,7/23,3080,0,0,UP
+29379,passo_campo,ViridianCity,22,28,,,7:Nv7,7/23,3080,0,0,UP
+29414,passo_campo,ViridianCity,22,27,,,7:Nv7,7/23,3080,0,0,UP
+29449,passo_campo,ViridianCity,22,26,,,7:Nv7,7/23,3080,0,0,UP
+29484,passo_campo,ViridianCity,22,25,,,7:Nv7,7/23,3080,0,0,UP
+29519,passo_campo,ViridianCity,22,24,,,7:Nv7,7/23,3080,0,0,UP
+29554,passo_campo,ViridianCity,22,23,,,7:Nv7,7/23,3080,0,0,UP
+29589,passo_campo,ViridianCity,22,22,,,7:Nv7,7/23,3080,0,0,UP
+29624,passo_campo,ViridianCity,22,21,,,7:Nv7,7/23,3080,0,0,UP
+29659,passo_campo,ViridianCity,22,20,,,7:Nv7,7/23,3080,0,0,UP
+29729,passo_campo,ViridianCity,23,20,,,7:Nv7,7/23,3080,0,0,RIGHT
+29764,passo_campo,ViridianCity,24,20,,,7:Nv7,7/23,3080,0,0,RIGHT
+29799,passo_campo,ViridianCity,25,20,,,7:Nv7,7/23,3080,0,0,RIGHT
+29834,passo_campo,ViridianCity,26,20,,,7:Nv7,7/23,3080,0,0,RIGHT
+29869,passo_campo,ViridianCity,27,20,,,7:Nv7,7/23,3080,0,0,RIGHT
+29904,passo_campo,ViridianCity,28,20,,,7:Nv7,7/23,3080,0,0,RIGHT
+29939,passo_campo,ViridianCity,29,20,,,7:Nv7,7/23,3080,0,0,RIGHT
+29974,passo_campo,ViridianCity,30,20,,,7:Nv7,7/23,3080,0,0,RIGHT
+30009,passo_campo,ViridianCity,31,20,,,7:Nv7,7/23,3080,0,0,RIGHT
+30044,passo_campo,ViridianCity,32,20,,,7:Nv7,7/23,3080,0,0,RIGHT
+30079,passo_campo,ViridianCity,33,20,,,7:Nv7,7/23,3080,0,0,RIGHT
+30114,passo_campo,ViridianCity,34,20,,,7:Nv7,7/23,3080,0,0,RIGHT
+30149,passo_campo,ViridianCity,35,20,,,7:Nv7,7/23,3080,0,0,RIGHT
+30184,passo_campo,ViridianCity,36,20,,,7:Nv7,7/23,3080,0,0,RIGHT
+31346,passo_campo,ViridianCity_Mart,4,3,,,7:Nv7,7/23,3080,0,0,UP
+31346,transicao,ViridianCity_Mart,4,3,,,7:Nv7,7/23,3080,0,0,ViridianCity -> ViridianCity_Mart
+31346,mapa_visitado,ViridianCity_Mart,4,3,,,7:Nv7,7/23,3080,0,0,ViridianCity_Mart
+31346,encomenda_recebida,ViridianCity_Mart,4,3,,,7:Nv7,7/23,3080,0,0,
+31416,passo_campo,ViridianCity_Mart,4,4,,,7:Nv7,7/23,3080,0,0,DOWN
+31451,passo_campo,ViridianCity_Mart,4,5,,,7:Nv7,7/23,3080,0,0,DOWN
+31486,passo_campo,ViridianCity_Mart,4,6,,,7:Nv7,7/23,3080,0,0,DOWN
+31521,passo_campo,ViridianCity_Mart,4,7,,,7:Nv7,7/23,3080,0,0,DOWN
+31688,passo_campo,ViridianCity,36,20,,,7:Nv7,7/23,3080,0,0,DOWN
+31688,transicao,ViridianCity,36,20,,,7:Nv7,7/23,3080,0,0,ViridianCity_Mart -> ViridianCity
+31723,passo_campo,ViridianCity,36,21,,,7:Nv7,7/23,3080,0,0,DOWN
+31758,passo_campo,ViridianCity,36,22,,,7:Nv7,7/23,3080,0,0,DOWN
+31793,passo_campo,ViridianCity,36,23,,,7:Nv7,7/23,3080,0,0,DOWN
+31828,passo_campo,ViridianCity,36,24,,,7:Nv7,7/23,3080,0,0,DOWN
+31863,passo_campo,ViridianCity,36,25,,,7:Nv7,7/23,3080,0,0,DOWN
+31898,passo_campo,ViridianCity,36,26,,,7:Nv7,7/23,3080,0,0,DOWN
+31933,passo_campo,ViridianCity,36,27,,,7:Nv7,7/23,3080,0,0,DOWN
+31968,passo_campo,ViridianCity,36,28,,,7:Nv7,7/23,3080,0,0,DOWN
+32003,passo_campo,ViridianCity,36,29,,,7:Nv7,7/23,3080,0,0,DOWN
+32038,passo_campo,ViridianCity,36,31,,,7:Nv7,7/23,3080,0,0,DOWN
+32073,passo_campo,ViridianCity,36,32,,,7:Nv7,7/23,3080,0,0,DOWN
+32108,passo_campo,ViridianCity,36,33,,,7:Nv7,7/23,3080,0,0,DOWN
+32143,passo_campo,ViridianCity,36,34,,,7:Nv7,7/23,3080,0,0,DOWN
+32178,passo_campo,ViridianCity,36,35,,,7:Nv7,7/23,3080,0,0,DOWN
+32248,passo_campo,ViridianCity,35,35,,,7:Nv7,7/23,3080,0,0,LEFT
+32283,passo_campo,ViridianCity,34,35,,,7:Nv7,7/23,3080,0,0,LEFT
+32318,passo_campo,ViridianCity,33,35,,,7:Nv7,7/23,3080,0,0,LEFT
+32353,passo_campo,ViridianCity,32,35,,,7:Nv7,7/23,3080,0,0,LEFT
+32388,passo_campo,ViridianCity,31,35,,,7:Nv7,7/23,3080,0,0,LEFT
+32423,passo_campo,ViridianCity,30,35,,,7:Nv7,7/23,3080,0,0,LEFT
+32458,passo_campo,ViridianCity,29,35,,,7:Nv7,7/23,3080,0,0,LEFT
+32493,passo_campo,ViridianCity,28,35,,,7:Nv7,7/23,3080,0,0,LEFT
+32528,passo_campo,ViridianCity,27,35,,,7:Nv7,7/23,3080,0,0,LEFT
+32563,passo_campo,ViridianCity,26,35,,,7:Nv7,7/23,3080,0,0,LEFT
+32598,passo_campo,ViridianCity,25,35,,,7:Nv7,7/23,3080,0,0,LEFT
+32668,passo_campo,ViridianCity,25,36,,,7:Nv7,7/23,3080,0,0,DOWN
+32703,passo_campo,ViridianCity,25,37,,,7:Nv7,7/23,3080,0,0,DOWN
+32738,passo_campo,ViridianCity,25,38,,,7:Nv7,7/23,3080,0,0,DOWN
+32773,passo_campo,ViridianCity,25,39,,,7:Nv7,7/23,3080,0,0,DOWN
+32808,passo_campo,Route1,13,0,,,7:Nv7,7/23,3080,0,0,DOWN
+32808,transicao,Route1,13,0,,,7:Nv7,7/23,3080,0,0,ViridianCity -> Route1
+32843,passo_campo,Route1,13,1,,,7:Nv7,7/23,3080,0,0,DOWN
+32878,passo_campo,Route1,13,2,,,7:Nv7,7/23,3080,0,0,DOWN
+32913,passo_campo,Route1,13,3,,,7:Nv7,7/23,3080,0,0,DOWN
+32983,passo_campo,Route1,12,3,,,7:Nv7,7/23,3080,0,0,LEFT
+33018,passo_campo,Route1,11,3,,,7:Nv7,7/23,3080,0,0,LEFT
+33053,passo_campo,Route1,10,3,,,7:Nv7,7/23,3080,0,0,LEFT
+33088,passo_campo,Route1,9,3,,,7:Nv7,7/23,3080,0,0,LEFT
+33123,passo_campo,Route1,8,3,,,7:Nv7,7/23,3080,0,0,LEFT
+33158,passo_campo,Route1,7,3,,,7:Nv7,7/23,3080,0,0,LEFT
+33228,passo_campo,Route1,7,4,,,7:Nv7,7/23,3080,0,0,DOWN
+33263,passo_campo,Route1,7,6,,,7:Nv7,7/23,3080,0,0,DOWN
+33298,passo_campo,Route1,7,7,,,7:Nv7,7/23,3080,0,0,DOWN
+33333,passo_campo,Route1,7,8,,,7:Nv7,7/23,3080,0,0,DOWN
+33368,passo_campo,Route1,7,9,,,7:Nv7,7/23,3080,0,0,DOWN
+33403,passo_campo,Route1,7,11,,,7:Nv7,7/23,3080,0,0,DOWN
+33438,passo_campo,Route1,7,12,,,7:Nv7,7/23,3080,0,0,DOWN
+33508,passo_campo,Route1,8,12,,,7:Nv7,7/23,3080,0,0,RIGHT
+33543,passo_campo,Route1,9,12,,,7:Nv7,7/23,3080,0,0,RIGHT
+33613,passo_campo,Route1,9,13,,,7:Nv7,7/23,3080,0,0,DOWN
+33648,passo_campo,Route1,9,14,,,7:Nv7,7/23,3080,0,0,DOWN
+33683,passo_campo,Route1,9,16,,,7:Nv7,7/23,3080,0,0,DOWN
+33718,passo_campo,Route1,9,17,,,7:Nv7,7/23,3080,0,0,DOWN
+33788,passo_campo,Route1,10,17,,,7:Nv7,7/23,3080,0,0,RIGHT
+33823,passo_campo,Route1,11,17,,,7:Nv7,7/23,3080,0,0,RIGHT
+33858,passo_campo,Route1,12,17,,,7:Nv7,7/23,3080,0,0,RIGHT
+33893,passo_campo,Route1,13,17,,,7:Nv7,7/23,3080,0,0,RIGHT
+33928,passo_campo,Route1,14,17,,,7:Nv7,7/23,3080,0,0,RIGHT
+33963,passo_campo,Route1,15,17,,,7:Nv7,7/23,3080,0,0,RIGHT
+34033,passo_campo,Route1,15,18,,,7:Nv7,7/23,3080,0,0,DOWN
+34103,passo_campo,Route1,16,18,,,7:Nv7,7/23,3080,0,0,RIGHT
+34138,passo_campo,Route1,17,18,,,7:Nv7,7/23,3080,0,0,RIGHT
+34173,passo_campo,Route1,18,18,,,7:Nv7,7/23,3080,0,0,RIGHT
+34243,passo_campo,Route1,18,19,,,7:Nv7,7/23,3080,0,0,DOWN
+34278,passo_campo,Route1,18,21,,,7:Nv7,7/23,3080,0,0,DOWN
+34313,passo_campo,Route1,18,22,,,7:Nv7,7/23,3080,0,0,DOWN
+34348,passo_campo,Route1,18,23,,,7:Nv7,7/23,3080,0,0,DOWN
+34383,passo_campo,Route1,18,24,,,7:Nv7,7/23,3080,0,0,DOWN
+34418,passo_campo,Route1,18,25,,,7:Nv7,7/23,3080,0,0,DOWN
+34453,passo_campo,Route1,18,27,,,7:Nv7,7/23,3080,0,0,DOWN
+34488,passo_campo,Route1,18,28,,,7:Nv7,7/23,3080,0,0,DOWN
+34523,passo_campo,Route1,18,29,,,7:Nv7,7/23,3080,0,0,DOWN
+34558,passo_campo,Route1,18,30,,,7:Nv7,7/23,3080,0,0,DOWN
+34628,passo_campo,Route1,17,30,,,7:Nv7,7/23,3080,0,0,LEFT
+34698,passo_campo,Route1,17,32,,,7:Nv7,7/23,3080,0,0,DOWN
+34768,passo_campo,Route1,16,32,,,7:Nv7,7/23,3080,0,0,LEFT
+34838,passo_campo,Route1,16,33,,,7:Nv7,7/23,3080,0,0,DOWN
+34908,passo_campo,Route1,15,33,,,7:Nv7,7/23,3080,0,0,LEFT
+34943,passo_campo,Route1,14,33,,,7:Nv7,7/23,3080,0,0,LEFT
+35013,passo_campo,Route1,14,34,,,7:Nv7,7/23,3080,0,0,DOWN
+35048,passo_campo,Route1,14,35,,,7:Nv7,7/23,3080,0,0,DOWN
+35118,passo_campo,Route1,13,35,,,7:Nv7,7/23,3080,0,0,LEFT
+35188,passo_campo,Route1,13,36,,,7:Nv7,7/23,3080,0,0,DOWN
+35223,passo_campo,Route1,13,37,,,7:Nv7,7/23,3080,0,0,DOWN
+35258,passo_campo,Route1,13,38,,,7:Nv7,7/23,3080,0,0,DOWN
+35293,passo_campo,Route1,13,39,,,7:Nv7,7/23,3080,0,0,DOWN
+35328,passo_campo,PalletTown,13,0,,,7:Nv7,7/23,3080,0,0,DOWN
+35328,transicao,PalletTown,13,0,,,7:Nv7,7/23,3080,0,0,Route1 -> PalletTown
+35363,passo_campo,PalletTown,13,1,,,7:Nv7,7/23,3080,0,0,DOWN
+35398,passo_campo,PalletTown,13,2,,,7:Nv7,7/23,3080,0,0,DOWN
+35433,passo_campo,PalletTown,13,3,,,7:Nv7,7/23,3080,0,0,DOWN
+35468,passo_campo,PalletTown,13,4,,,7:Nv7,7/23,3080,0,0,DOWN
+35503,passo_campo,PalletTown,13,5,,,7:Nv7,7/23,3080,0,0,DOWN
+35598,passo_campo,PalletTown,13,6,,,7:Nv7,7/23,3080,0,0,DOWN
+35668,passo_campo,PalletTown,12,6,,,7:Nv7,7/23,3080,0,0,LEFT
+35738,passo_campo,PalletTown,12,7,,,7:Nv7,7/23,3080,0,0,DOWN
+35773,passo_campo,PalletTown,12,8,,,7:Nv7,7/23,3080,0,0,DOWN
+35808,passo_campo,PalletTown,12,9,,,7:Nv7,7/23,3080,0,0,DOWN
+35843,passo_campo,PalletTown,12,10,,,7:Nv7,7/23,3080,0,0,DOWN
+35878,passo_campo,PalletTown,12,11,,,7:Nv7,7/23,3080,0,0,DOWN
+35913,passo_campo,PalletTown,12,12,,,7:Nv7,7/23,3080,0,0,DOWN
+35948,passo_campo,PalletTown,12,13,,,7:Nv7,7/23,3080,0,0,DOWN
+35983,passo_campo,PalletTown,12,14,,,7:Nv7,7/23,3080,0,0,DOWN
+36053,passo_campo,PalletTown,13,14,,,7:Nv7,7/23,3080,0,0,RIGHT
+36088,passo_campo,PalletTown,14,14,,,7:Nv7,7/23,3080,0,0,RIGHT
+36123,passo_campo,PalletTown,15,14,,,7:Nv7,7/23,3080,0,0,RIGHT
+36158,passo_campo,PalletTown,16,14,,,7:Nv7,7/23,3080,0,0,RIGHT
+36324,passo_campo,PalletTown_ProfessorOaksLab,6,12,,,7:Nv7,7/23,3080,0,0,UP
+36324,transicao,PalletTown_ProfessorOaksLab,6,12,,,7:Nv7,7/23,3080,0,0,PalletTown -> PalletTown_ProfessorOaksLab
+36359,passo_campo,PalletTown_ProfessorOaksLab,6,11,,,7:Nv7,7/23,3080,0,0,UP
+36394,passo_campo,PalletTown_ProfessorOaksLab,6,10,,,7:Nv7,7/23,3080,0,0,UP
+36429,passo_campo,PalletTown_ProfessorOaksLab,6,9,,,7:Nv7,7/23,3080,0,0,UP
+36464,passo_campo,PalletTown_ProfessorOaksLab,6,8,,,7:Nv7,7/23,3080,0,0,UP
+36499,passo_campo,PalletTown_ProfessorOaksLab,6,7,,,7:Nv7,7/23,3080,0,0,UP
+36534,passo_campo,PalletTown_ProfessorOaksLab,6,6,,,7:Nv7,7/23,3080,0,0,UP
+36569,passo_campo,PalletTown_ProfessorOaksLab,6,5,,,7:Nv7,7/23,3080,0,0,UP
+36604,passo_campo,PalletTown_ProfessorOaksLab,6,4,,,7:Nv7,7/23,3080,0,0,UP
+43517,pokedex_recebida,PalletTown_ProfessorOaksLab,6,4,,,7:Nv7,7/23,3080,5,0,
+43552,passo_campo,PalletTown_ProfessorOaksLab,6,5,,,7:Nv7,7/23,3080,5,0,DOWN
+43587,passo_campo,PalletTown_ProfessorOaksLab,6,6,,,7:Nv7,7/23,3080,5,0,DOWN
+43622,passo_campo,PalletTown_ProfessorOaksLab,6,7,,,7:Nv7,7/23,3080,5,0,DOWN
+43657,passo_campo,PalletTown_ProfessorOaksLab,6,8,,,7:Nv7,7/23,3080,5,0,DOWN
+43692,passo_campo,PalletTown_ProfessorOaksLab,6,9,,,7:Nv7,7/23,3080,5,0,DOWN
+43727,passo_campo,PalletTown_ProfessorOaksLab,6,10,,,7:Nv7,7/23,3080,5,0,DOWN
+43762,passo_campo,PalletTown_ProfessorOaksLab,6,11,,,7:Nv7,7/23,3080,5,0,DOWN
+43797,passo_campo,PalletTown_ProfessorOaksLab,6,12,,,7:Nv7,7/23,3080,5,0,DOWN
+43964,passo_campo,PalletTown,16,14,,,7:Nv7,7/23,3080,5,0,DOWN
+43964,transicao,PalletTown,16,14,,,7:Nv7,7/23,3080,5,0,PalletTown_ProfessorOaksLab -> PalletTown
+44034,passo_campo,PalletTown,15,14,,,7:Nv7,7/23,3080,5,0,LEFT
+44069,passo_campo,PalletTown,14,14,,,7:Nv7,7/23,3080,5,0,LEFT
+44104,passo_campo,PalletTown,13,14,,,7:Nv7,7/23,3080,5,0,LEFT
+44139,passo_campo,PalletTown,12,14,,,7:Nv7,7/23,3080,5,0,LEFT
+44209,passo_campo,PalletTown,12,13,,,7:Nv7,7/23,3080,5,0,UP
+44244,passo_campo,PalletTown,12,12,,,7:Nv7,7/23,3080,5,0,UP
+44279,passo_campo,PalletTown,12,11,,,7:Nv7,7/23,3080,5,0,UP
+44314,passo_campo,PalletTown,12,10,,,7:Nv7,7/23,3080,5,0,UP
+44349,passo_campo,PalletTown,12,9,,,7:Nv7,7/23,3080,5,0,UP
+44384,passo_campo,PalletTown,12,8,,,7:Nv7,7/23,3080,5,0,UP
+44419,passo_campo,PalletTown,12,7,,,7:Nv7,7/23,3080,5,0,UP
+44454,passo_campo,PalletTown,12,6,,,7:Nv7,7/23,3080,5,0,UP
+44489,passo_campo,PalletTown,12,5,,,7:Nv7,7/23,3080,5,0,UP
+44524,passo_campo,PalletTown,12,4,,,7:Nv7,7/23,3080,5,0,UP
+44559,passo_campo,PalletTown,12,3,,,7:Nv7,7/23,3080,5,0,UP
+44594,passo_campo,PalletTown,12,2,,,7:Nv7,7/23,3080,5,0,UP
+44629,passo_campo,PalletTown,12,1,,,7:Nv7,7/23,3080,5,0,UP
+44664,passo_campo,PalletTown,12,0,,,7:Nv7,7/23,3080,5,0,UP
+44699,passo_campo,Route1,12,39,,,7:Nv7,7/23,3080,5,0,UP
+44699,transicao,Route1,12,39,,,7:Nv7,7/23,3080,5,0,PalletTown -> Route1
+44734,passo_campo,Route1,12,38,,,7:Nv7,7/23,3080,5,0,UP
+44769,passo_campo,Route1,12,37,,,7:Nv7,7/23,3080,5,0,UP
+44804,passo_campo,Route1,12,36,,,7:Nv7,7/23,3080,5,0,UP
+44839,passo_campo,Route1,12,35,,,7:Nv7,7/23,3080,5,0,UP
+44874,passo_campo,Route1,12,34,,,7:Nv7,7/23,3080,5,0,UP
+44909,passo_campo,Route1,12,33,,,7:Nv7,7/23,3080,5,0,UP
+44944,passo_campo,Route1,12,32,,,7:Nv7,7/23,3080,5,0,UP
+45014,passo_campo,Route1,11,32,,,7:Nv7,7/23,3080,5,0,LEFT
+45049,passo_campo,Route1,10,32,,,7:Nv7,7/23,3080,5,0,LEFT
+45636,batalha_iniciada,Route1,9,32,16,3,7:Nv7,7/23,3080,5,0,selvagem
+45636,capturar,Route1,9,32,16,3,7:Nv7,7/23,3080,5,0,novos_tipos=2; hp_alvo=1.00
+45861,arremesso_confirmado,Route1,9,32,16,3,7:Nv7,7/23,3080,4,0,
+47529,batalha_encerrada,Route1,9,32,16,,7:Nv7,0/23,3080,4,0,derrota
+49857,passo_campo,PalletTown_PlayersHouse_1F,8,5,,,7:Nv7,23/23,3024,4,0,LEFT
+49857,transicao,PalletTown_PlayersHouse_1F,8,5,,,7:Nv7,23/23,3024,4,0,Route1 -> PalletTown_PlayersHouse_1F
+49857,mapa_visitado,PalletTown_PlayersHouse_1F,8,5,,,7:Nv7,23/23,3024,4,0,PalletTown_PlayersHouse_1F
+49927,passo_campo,PalletTown_PlayersHouse_1F,8,6,,,7:Nv7,23/23,3024,4,0,DOWN
+49962,passo_campo,PalletTown_PlayersHouse_1F,8,7,,,7:Nv7,23/23,3024,4,0,DOWN
+49997,passo_campo,PalletTown_PlayersHouse_1F,8,8,,,7:Nv7,23/23,3024,4,0,DOWN
+50067,passo_campo,PalletTown_PlayersHouse_1F,7,8,,,7:Nv7,23/23,3024,4,0,LEFT
+50102,passo_campo,PalletTown_PlayersHouse_1F,6,8,,,7:Nv7,23/23,3024,4,0,LEFT
+50137,passo_campo,PalletTown_PlayersHouse_1F,5,8,,,7:Nv7,23/23,3024,4,0,LEFT
+50172,passo_campo,PalletTown_PlayersHouse_1F,4,8,,,7:Nv7,23/23,3024,4,0,LEFT
+50326,passo_campo,PalletTown,6,8,,,7:Nv7,23/23,3024,4,0,DOWN
+50326,transicao,PalletTown,6,8,,,7:Nv7,23/23,3024,4,0,PalletTown_PlayersHouse_1F -> PalletTown
+50396,passo_campo,PalletTown,7,8,,,7:Nv7,23/23,3024,4,0,RIGHT
+50431,passo_campo,PalletTown,8,8,,,7:Nv7,23/23,3024,4,0,RIGHT
+50466,passo_campo,PalletTown,9,8,,,7:Nv7,23/23,3024,4,0,RIGHT
+50501,passo_campo,PalletTown,10,8,,,7:Nv7,23/23,3024,4,0,RIGHT
+50571,passo_campo,PalletTown,10,7,,,7:Nv7,23/23,3024,4,0,UP
+50606,passo_campo,PalletTown,10,6,,,7:Nv7,23/23,3024,4,0,UP
+50641,passo_campo,PalletTown,10,5,,,7:Nv7,23/23,3024,4,0,UP
+50676,passo_campo,PalletTown,10,4,,,7:Nv7,23/23,3024,4,0,UP
+50711,passo_campo,PalletTown,10,3,,,7:Nv7,23/23,3024,4,0,UP
+50746,passo_campo,PalletTown,10,2,,,7:Nv7,23/23,3024,4,0,UP
+50816,passo_campo,PalletTown,11,2,,,7:Nv7,23/23,3024,4,0,RIGHT
+50851,passo_campo,PalletTown,12,2,,,7:Nv7,23/23,3024,4,0,RIGHT
+50921,passo_campo,PalletTown,12,1,,,7:Nv7,23/23,3024,4,0,UP
+50956,passo_campo,PalletTown,12,0,,,7:Nv7,23/23,3024,4,0,UP
+50991,passo_campo,Route1,12,39,,,7:Nv7,23/23,3024,4,0,UP
+50991,transicao,Route1,12,39,,,7:Nv7,23/23,3024,4,0,PalletTown -> Route1
+51578,batalha_iniciada,Route1,12,38,16,3,7:Nv7,23/23,3024,4,0,selvagem
+51602,golpe,Route1,12,38,16,3,7:Nv7,23/23,3024,4,0,145 (enfraquecer para captura)
+52238,capturar,Route1,12,38,16,3,7:Nv7,20/23,3024,4,0,novos_tipos=2; hp_alvo=0.60
+52358,arremesso_confirmado,Route1,12,38,16,3,7:Nv7,20/23,3024,3,0,
+53702,batalha_encerrada,Route1,12,38,16,,7:Nv7/16:Nv3,20/23/9/15,3024,3,0,captura
+53702,captura_confirmada,Route1,12,38,16,,7:Nv7/16:Nv3,20/23/9/15,3024,3,0,
+53738,passo_campo,Route1,12,38,,,7:Nv7/16:Nv3,20/23/9/15,3024,3,0,UP
+53773,passo_campo,Route1,12,37,,,7:Nv7/16:Nv3,20/23/9/15,3024,3,0,UP
+53808,passo_campo,Route1,12,36,,,7:Nv7/16:Nv3,20/23/9/15,3024,3,0,UP
+53843,passo_campo,Route1,12,35,,,7:Nv7/16:Nv3,20/23/9/15,3024,3,0,UP
+53878,passo_campo,Route1,12,34,,,7:Nv7/16:Nv3,20/23/9/15,3024,3,0,UP
+53913,passo_campo,Route1,12,33,,,7:Nv7/16:Nv3,20/23/9/15,3024,3,0,UP
+53948,passo_campo,Route1,12,32,,,7:Nv7/16:Nv3,20/23/9/15,3024,3,0,UP
+54018,passo_campo,Route1,11,32,,,7:Nv7/16:Nv3,20/23/9/15,3024,3,0,LEFT
+54053,passo_campo,Route1,10,32,,,7:Nv7/16:Nv3,20/23/9/15,3024,3,0,LEFT
+54088,passo_campo,Route1,9,32,,,7:Nv7/16:Nv3,20/23/9/15,3024,3,0,LEFT
+54123,passo_campo,Route1,8,32,,,7:Nv7/16:Nv3,20/23/9/15,3024,3,0,LEFT
+54698,batalha_iniciada,Route1,8,32,19,3,7:Nv7/16:Nv3,20/23/9/15,3024,3,0,selvagem
+54722,golpe,Route1,8,32,19,3,7:Nv7/16:Nv3,20/23/9/15,3024,3,0,145 (dano esperado)
+55376,golpe,Route1,8,32,19,3,7:Nv7/16:Nv3,17/23/9/15,3024,3,0,145 (enfraquecer para captura)
+56264,capturar,Route1,8,32,19,3,7:Nv7/16:Nv3,14/23/9/15,3024,3,0,novos_tipos=0; hp_alvo=0.33
+56384,arremesso_confirmado,Route1,8,32,19,3,7:Nv7/16:Nv3,14/23/9/15,3024,2,0,
+57728,batalha_encerrada,Route1,8,32,19,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,captura
+57728,captura_confirmada,Route1,8,32,19,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,
+57799,passo_campo,Route1,8,31,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,UP
+57834,passo_campo,Route1,8,30,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,UP
+57869,passo_campo,Route1,8,29,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,UP
+57904,passo_campo,Route1,8,28,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,UP
+57939,passo_campo,Route1,8,27,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,UP
+58009,passo_campo,Route1,9,27,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,RIGHT
+58044,passo_campo,Route1,10,27,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,RIGHT
+58079,passo_campo,Route1,11,27,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,RIGHT
+58114,passo_campo,Route1,12,27,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,RIGHT
+58184,passo_campo,Route1,12,26,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,UP
+58219,passo_campo,Route1,12,25,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,UP
+58254,passo_campo,Route1,12,24,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,UP
+58289,passo_campo,Route1,12,23,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,UP
+58324,passo_campo,Route1,12,22,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,UP
+58359,passo_campo,Route1,12,21,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,UP
+58429,passo_campo,Route1,11,21,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,LEFT
+58464,passo_campo,Route1,10,21,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,LEFT
+58534,passo_campo,Route1,10,20,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,UP
+58569,passo_campo,Route1,10,19,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,UP
+58604,passo_campo,Route1,10,18,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,UP
+58639,passo_campo,Route1,10,17,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,UP
+58709,passo_campo,Route1,11,17,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,RIGHT
+58744,passo_campo,Route1,12,17,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,RIGHT
+58779,passo_campo,Route1,13,17,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,RIGHT
+58814,passo_campo,Route1,14,17,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,RIGHT
+58849,passo_campo,Route1,15,17,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,RIGHT
+58884,passo_campo,Route1,16,17,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,RIGHT
+58954,passo_campo,Route1,16,16,,,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,UP
+59541,batalha_iniciada,Route1,16,15,16,3,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,selvagem
+59565,golpe,Route1,16,15,16,3,7:Nv7/16:Nv3/19:Nv3,14/23/9/15/5/15,3024,2,0,145 (dano esperado)
+60201,trocar,Route1,16,15,16,3,7:Nv7/16:Nv3/19:Nv3,11/23/9/15/5/15,3024,2,0,preservar HP
+60512,troca_confirmada,Route1,16,15,16,,7:Nv7/16:Nv3/19:Nv3,11/23/9/15/5/15,3024,2,0,
+60902,golpe,Route1,16,15,16,3,7:Nv7/16:Nv3/19:Nv3,11/23/4/15/5/15,3024,2,0,33 (dano esperado)
+61538,apos_desmaio,Route1,16,15,16,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,continuar com reserva
+61675,substituicao_obrigatoria,Route1,16,15,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,após desmaio
+61927,golpe,Route1,16,15,16,3,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,145 (dano esperado)
+62767,batalha_encerrada,Route1,16,15,16,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,vitoria
+62803,passo_campo,Route1,16,15,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+62838,passo_campo,Route1,16,14,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+62908,passo_campo,Route1,15,14,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,LEFT
+62978,passo_campo,Route1,15,13,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+63013,passo_campo,Route1,15,12,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+63048,passo_campo,Route1,15,11,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+63118,passo_campo,Route1,16,11,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,RIGHT
+63188,passo_campo,Route1,16,10,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+63223,passo_campo,Route1,16,9,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+63258,passo_campo,Route1,16,8,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+63293,passo_campo,Route1,16,7,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+63328,passo_campo,Route1,16,6,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+63363,passo_campo,Route1,16,5,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+63398,passo_campo,Route1,16,4,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+63433,passo_campo,Route1,16,3,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+63468,passo_campo,Route1,16,2,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+63538,passo_campo,Route1,15,2,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,LEFT
+63573,passo_campo,Route1,14,2,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,LEFT
+63608,passo_campo,Route1,13,2,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,LEFT
+63678,passo_campo,Route1,13,1,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+63713,passo_campo,Route1,13,0,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+63748,passo_campo,ViridianCity,25,39,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+63748,transicao,ViridianCity,25,39,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,Route1 -> ViridianCity
+63783,passo_campo,ViridianCity,25,38,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+63818,passo_campo,ViridianCity,25,37,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+63853,passo_campo,ViridianCity,25,36,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+63888,passo_campo,ViridianCity,25,35,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+63923,passo_campo,ViridianCity,25,34,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+63958,passo_campo,ViridianCity,25,33,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+63993,passo_campo,ViridianCity,25,32,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+64028,passo_campo,ViridianCity,25,31,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+64098,passo_campo,ViridianCity,24,31,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,LEFT
+64133,passo_campo,ViridianCity,23,31,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,LEFT
+64168,passo_campo,ViridianCity,22,31,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,LEFT
+64238,passo_campo,ViridianCity,22,30,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+64273,passo_campo,ViridianCity,22,29,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+64308,passo_campo,ViridianCity,22,28,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+64343,passo_campo,ViridianCity,22,27,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+64413,passo_campo,ViridianCity,23,27,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,RIGHT
+64448,passo_campo,ViridianCity,24,27,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,RIGHT
+64483,passo_campo,ViridianCity,25,27,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,RIGHT
+64518,passo_campo,ViridianCity,26,27,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,RIGHT
+64720,passo_campo,ViridianCity_PokemonCenter_1F,7,8,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+64720,transicao,ViridianCity_PokemonCenter_1F,7,8,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,ViridianCity -> ViridianCity_PokemonCenter_1F
+64720,mapa_visitado,ViridianCity_PokemonCenter_1F,7,8,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,ViridianCity_PokemonCenter_1F
+64755,passo_campo,ViridianCity_PokemonCenter_1F,7,7,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+64790,passo_campo,ViridianCity_PokemonCenter_1F,7,6,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+64825,passo_campo,ViridianCity_PokemonCenter_1F,7,5,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+64860,passo_campo,ViridianCity_PokemonCenter_1F,7,4,,,7:Nv7/16:Nv3/19:Nv3,11/23/0/15/5/15,3024,2,0,UP
+66145,cura_confirmada,ViridianCity_PokemonCenter_1F,7,4,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,37 HP restaurados
+66215,passo_campo,ViridianCity_PokemonCenter_1F,7,5,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,DOWN
+66250,passo_campo,ViridianCity_PokemonCenter_1F,7,6,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,DOWN
+66285,passo_campo,ViridianCity_PokemonCenter_1F,7,7,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,DOWN
+66320,passo_campo,ViridianCity_PokemonCenter_1F,7,8,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,DOWN
+66499,passo_campo,ViridianCity,26,27,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,DOWN
+66499,transicao,ViridianCity,26,27,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,ViridianCity_PokemonCenter_1F -> ViridianCity
+66569,passo_campo,ViridianCity,27,27,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,RIGHT
+66604,passo_campo,ViridianCity,28,27,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,RIGHT
+66639,passo_campo,ViridianCity,29,27,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,RIGHT
+66709,passo_campo,ViridianCity,29,26,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,UP
+66744,passo_campo,ViridianCity,29,25,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,UP
+66779,passo_campo,ViridianCity,29,24,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,UP
+66814,passo_campo,ViridianCity,29,23,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,UP
+66849,passo_campo,ViridianCity,29,22,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,UP
+66884,passo_campo,ViridianCity,29,21,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,UP
+66919,passo_campo,ViridianCity,29,20,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,UP
+66989,passo_campo,ViridianCity,30,20,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,RIGHT
+67024,passo_campo,ViridianCity,31,20,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,RIGHT
+67059,passo_campo,ViridianCity,32,20,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,RIGHT
+67094,passo_campo,ViridianCity,33,20,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,RIGHT
+67129,passo_campo,ViridianCity,34,20,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,RIGHT
+67164,passo_campo,ViridianCity,35,20,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,RIGHT
+67199,passo_campo,ViridianCity,36,20,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,RIGHT
+67365,passo_campo,ViridianCity_Mart,4,7,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,UP
+67365,transicao,ViridianCity_Mart,4,7,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,ViridianCity -> ViridianCity_Mart
+67400,passo_campo,ViridianCity_Mart,4,6,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,UP
+67435,passo_campo,ViridianCity_Mart,4,5,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,UP
+67470,passo_campo,ViridianCity_Mart,4,4,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,UP
+67505,passo_campo,ViridianCity_Mart,4,3,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,3024,2,0,UP
+68504,compra_confirmada,ViridianCity_Mart,4,3,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,"item=13, quantidade=2, custo=600"
+68504,explorar,ViridianCity_Mart,4,3,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,Route1; utilidade=1.0
+68574,passo_campo,ViridianCity_Mart,4,4,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+68609,passo_campo,ViridianCity_Mart,4,5,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+68644,passo_campo,ViridianCity_Mart,4,6,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+68679,passo_campo,ViridianCity_Mart,4,7,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+68846,passo_campo,ViridianCity,36,20,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+68846,transicao,ViridianCity,36,20,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,ViridianCity_Mart -> ViridianCity
+68881,passo_campo,ViridianCity,36,21,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+68916,passo_campo,ViridianCity,36,22,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+68951,passo_campo,ViridianCity,36,23,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+68986,passo_campo,ViridianCity,36,24,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+69021,passo_campo,ViridianCity,36,25,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+69056,passo_campo,ViridianCity,36,26,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+69091,passo_campo,ViridianCity,36,27,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+69126,passo_campo,ViridianCity,36,28,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+69161,passo_campo,ViridianCity,36,29,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+69196,passo_campo,ViridianCity,36,31,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+69231,passo_campo,ViridianCity,36,32,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+69266,passo_campo,ViridianCity,36,33,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+69301,passo_campo,ViridianCity,36,34,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+69336,passo_campo,ViridianCity,36,35,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+69406,passo_campo,ViridianCity,35,35,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+69441,passo_campo,ViridianCity,34,35,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+69476,passo_campo,ViridianCity,33,35,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+69511,passo_campo,ViridianCity,32,35,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+69546,passo_campo,ViridianCity,31,35,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+69581,passo_campo,ViridianCity,30,35,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+69616,passo_campo,ViridianCity,29,35,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+69651,passo_campo,ViridianCity,28,35,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+69686,passo_campo,ViridianCity,27,35,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+69721,passo_campo,ViridianCity,26,35,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+69756,passo_campo,ViridianCity,25,35,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+69826,passo_campo,ViridianCity,25,36,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+69861,passo_campo,ViridianCity,25,37,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+69896,passo_campo,ViridianCity,25,38,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+69931,passo_campo,ViridianCity,25,39,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+69966,passo_campo,Route1,13,0,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+69966,transicao,Route1,13,0,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,ViridianCity -> Route1
+70001,passo_campo,Route1,13,1,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+70036,passo_campo,Route1,13,2,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+70071,passo_campo,Route1,13,3,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+70106,passo_campo,Route1,13,4,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+70141,passo_campo,Route1,13,6,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+70211,passo_campo,Route1,14,6,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,RIGHT
+70246,passo_campo,Route1,15,6,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,RIGHT
+70316,passo_campo,Route1,15,7,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+70903,batalha_iniciada,Route1,15,8,19,4,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,selvagem
+70927,golpe,Route1,15,8,19,4,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,145 (dano esperado)
+71563,trocar,Route1,15,8,19,4,7:Nv7/16:Nv3/19:Nv3,20/23/15/15/15/15,2424,2,2,treinar reserva
+71883,troca_confirmada,Route1,15,8,19,,7:Nv7/16:Nv3/19:Nv3,20/23/15/15/15/15,2424,2,2,
+72513,golpe,Route1,15,8,19,4,7:Nv7/16:Nv3/19:Nv3,20/23/15/15/15/15,2424,2,2,33 (dano esperado)
+73179,golpe,Route1,15,8,19,4,7:Nv7/16:Nv3/19:Nv3,20/23/15/15/15/15,2424,2,2,33 (dano esperado)
+74163,batalha_encerrada,Route1,15,8,19,,7:Nv7/16:Nv3/19:Nv3,20/23/15/15/5/15,2424,2,2,vitoria
+74199,passo_campo,Route1,15,8,,,7:Nv7/16:Nv3/19:Nv3,20/23/15/15/5/15,2424,2,2,DOWN
+74269,passo_campo,Route1,15,7,,,7:Nv7/16:Nv3/19:Nv3,20/23/15/15/5/15,2424,2,2,UP
+74856,batalha_iniciada,Route1,15,6,19,3,7:Nv7/16:Nv3/19:Nv3,20/23/15/15/5/15,2424,2,2,selvagem
+74880,golpe,Route1,15,6,19,3,7:Nv7/16:Nv3/19:Nv3,20/23/15/15/5/15,2424,2,2,145 (dano esperado)
+75780,trocar,Route1,15,6,19,3,7:Nv7/16:Nv3/19:Nv3,17/23/15/15/5/15,2424,2,2,treinar reserva
+76091,troca_confirmada,Route1,15,6,16,,7:Nv7/16:Nv3/19:Nv3,17/23/15/15/5/15,2424,2,2,
+76493,golpe,Route1,15,6,19,3,7:Nv7/16:Nv3/19:Nv3,17/23/10/15/5/15,2424,2,2,33 (dano esperado)
+76931,golpe,Route1,15,6,19,3,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,33 (dano esperado)
+77663,batalha_encerrada,Route1,15,6,19,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,vitoria
+77699,passo_campo,Route1,15,6,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+77769,passo_campo,Route1,16,6,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,RIGHT
+77839,passo_campo,Route1,16,5,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+77874,passo_campo,Route1,16,4,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+77909,passo_campo,Route1,16,3,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+77944,passo_campo,Route1,16,2,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+78014,passo_campo,Route1,15,2,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,LEFT
+78049,passo_campo,Route1,14,2,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,LEFT
+78084,passo_campo,Route1,13,2,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,LEFT
+78154,passo_campo,Route1,13,1,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+78189,passo_campo,Route1,13,0,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+78224,passo_campo,ViridianCity,25,39,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+78224,transicao,ViridianCity,25,39,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,Route1 -> ViridianCity
+78259,passo_campo,ViridianCity,25,38,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+78294,passo_campo,ViridianCity,25,37,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+78329,passo_campo,ViridianCity,25,36,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+78364,passo_campo,ViridianCity,25,35,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+78399,passo_campo,ViridianCity,25,34,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+78434,passo_campo,ViridianCity,25,33,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+78469,passo_campo,ViridianCity,25,32,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+78504,passo_campo,ViridianCity,25,31,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+78574,passo_campo,ViridianCity,24,31,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,LEFT
+78609,passo_campo,ViridianCity,23,31,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,LEFT
+78644,passo_campo,ViridianCity,22,31,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,LEFT
+78714,passo_campo,ViridianCity,22,30,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+78749,passo_campo,ViridianCity,22,29,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+78784,passo_campo,ViridianCity,22,28,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+78819,passo_campo,ViridianCity,22,27,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+78889,passo_campo,ViridianCity,23,27,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,RIGHT
+78924,passo_campo,ViridianCity,24,27,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,RIGHT
+78959,passo_campo,ViridianCity,25,27,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,RIGHT
+78994,passo_campo,ViridianCity,26,27,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,RIGHT
+79196,passo_campo,ViridianCity_PokemonCenter_1F,7,8,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+79196,transicao,ViridianCity_PokemonCenter_1F,7,8,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,ViridianCity -> ViridianCity_PokemonCenter_1F
+79231,passo_campo,ViridianCity_PokemonCenter_1F,7,7,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+79266,passo_campo,ViridianCity_PokemonCenter_1F,7,6,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+79301,passo_campo,ViridianCity_PokemonCenter_1F,7,5,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+79336,passo_campo,ViridianCity_PokemonCenter_1F,7,4,,,7:Nv7/16:Nv3/19:Nv3,17/23/5/15/5/15,2424,2,2,UP
+80621,cura_confirmada,ViridianCity_PokemonCenter_1F,7,4,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,26 HP restaurados
+80621,explorar,ViridianCity_PokemonCenter_1F,7,4,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,Route22; utilidade=1.0
+80691,passo_campo,ViridianCity_PokemonCenter_1F,7,5,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+80726,passo_campo,ViridianCity_PokemonCenter_1F,7,6,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+80761,passo_campo,ViridianCity_PokemonCenter_1F,7,7,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+80796,passo_campo,ViridianCity_PokemonCenter_1F,7,8,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+80975,passo_campo,ViridianCity,26,27,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+80975,transicao,ViridianCity,26,27,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,ViridianCity_PokemonCenter_1F -> ViridianCity
+81045,passo_campo,ViridianCity,25,27,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+81080,passo_campo,ViridianCity,24,27,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+81115,passo_campo,ViridianCity,23,27,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+81185,passo_campo,ViridianCity,23,26,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,UP
+81220,passo_campo,ViridianCity,23,25,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,UP
+81255,passo_campo,ViridianCity,23,24,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,UP
+81290,passo_campo,ViridianCity,23,23,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,UP
+81325,passo_campo,ViridianCity,23,22,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,UP
+81360,passo_campo,ViridianCity,23,21,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,UP
+81395,passo_campo,ViridianCity,23,20,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,UP
+81430,passo_campo,ViridianCity,23,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,UP
+81500,passo_campo,ViridianCity,22,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+81535,passo_campo,ViridianCity,21,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+81570,passo_campo,ViridianCity,20,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+81605,passo_campo,ViridianCity,19,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+81640,passo_campo,ViridianCity,18,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+81675,passo_campo,ViridianCity,17,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+81710,passo_campo,ViridianCity,16,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+81745,passo_campo,ViridianCity,15,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+81780,passo_campo,ViridianCity,14,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+81815,passo_campo,ViridianCity,13,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+81850,passo_campo,ViridianCity,12,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+81885,passo_campo,ViridianCity,11,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+81920,passo_campo,ViridianCity,10,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+81955,passo_campo,ViridianCity,9,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+81990,passo_campo,ViridianCity,8,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+82025,passo_campo,ViridianCity,7,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+82060,passo_campo,ViridianCity,6,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+82095,passo_campo,ViridianCity,5,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+82130,passo_campo,ViridianCity,4,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+82165,passo_campo,ViridianCity,3,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+82200,passo_campo,ViridianCity,2,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+82235,passo_campo,ViridianCity,1,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+82270,passo_campo,ViridianCity,0,19,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+82305,passo_campo,Route22,47,9,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+82305,transicao,Route22,47,9,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,ViridianCity -> Route22
+82305,mapa_visitado,Route22,47,9,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,Route22
+82340,passo_campo,Route22,46,9,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+82375,passo_campo,Route22,45,9,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+82445,passo_campo,Route22,45,10,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+82480,passo_campo,Route22,45,11,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+82515,passo_campo,Route22,45,12,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+82550,passo_campo,Route22,45,13,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+82585,passo_campo,Route22,45,14,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+82655,passo_campo,Route22,44,14,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+82690,passo_campo,Route22,43,14,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+82725,passo_campo,Route22,42,14,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+82760,passo_campo,Route22,41,14,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+82795,passo_campo,Route22,40,14,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+82830,passo_campo,Route22,39,14,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+82900,passo_campo,Route22,39,13,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,UP
+82935,passo_campo,Route22,39,12,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,UP
+82970,passo_campo,Route22,39,11,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,UP
+83005,passo_campo,Route22,39,10,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,UP
+83040,passo_campo,Route22,39,9,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,UP
+83110,passo_campo,Route22,38,9,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,LEFT
+83180,passo_campo,Route22,38,10,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+83215,passo_campo,Route22,38,11,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+83250,passo_campo,Route22,38,12,,,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,DOWN
+83837,batalha_iniciada,Route22,38,13,19,3,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,selvagem
+83861,golpe,Route22,38,13,19,3,7:Nv7/16:Nv3/19:Nv3,23/23/15/15/15/15,2424,2,2,145 (dano esperado)
+84509,trocar,Route22,38,13,19,3,7:Nv7/16:Nv3/19:Nv3,19/23/15/15/15/15,2424,2,2,treinar reserva
+84829,troca_confirmada,Route22,38,13,19,,7:Nv7/16:Nv3/19:Nv3,19/23/15/15/15/15,2424,2,2,
+85231,golpe,Route22,38,13,19,3,7:Nv7/16:Nv3/19:Nv3,19/23/15/15/10/15,2424,2,2,33 (dano esperado)
+85897,golpe,Route22,38,13,19,3,7:Nv7/16:Nv3/19:Nv3,19/23/15/15/10/15,2424,2,2,33 (dano esperado)
+86629,batalha_encerrada,Route22,38,13,19,,7:Nv7/16:Nv3/19:Nv3,19/23/15/15/10/15,2424,2,2,vitoria
+86665,passo_campo,Route22,38,13,,,7:Nv7/16:Nv3/19:Nv3,19/23/15/15/10/15,2424,2,2,DOWN
+86665,explorar,Route22,38,13,,,7:Nv7/16:Nv3/19:Nv3,19/23/15/15/10/15,2424,2,2,Route22; utilidade=3.0
+86735,passo_campo,Route22,37,13,,,7:Nv7/16:Nv3/19:Nv3,19/23/15/15/10/15,2424,2,2,LEFT
+86805,passo_campo,Route22,37,12,,,7:Nv7/16:Nv3/19:Nv3,19/23/15/15/10/15,2424,2,2,UP
+86840,passo_campo,Route22,37,11,,,7:Nv7/16:Nv3/19:Nv3,19/23/15/15/10/15,2424,2,2,UP
+86875,passo_campo,Route22,37,10,,,7:Nv7/16:Nv3/19:Nv3,19/23/15/15/10/15,2424,2,2,UP
+87462,batalha_iniciada,Route22,37,9,19,2,7:Nv7/16:Nv3/19:Nv3,19/23/15/15/10/15,2424,2,2,selvagem
+87486,golpe,Route22,37,9,19,2,7:Nv7/16:Nv3/19:Nv3,19/23/15/15/10/15,2424,2,2,145 (dano esperado)
+88134,trocar,Route22,37,9,19,2,7:Nv7/16:Nv3/19:Nv3,16/23/15/15/10/15,2424,2,2,treinar reserva
+88445,troca_confirmada,Route22,37,9,16,,7:Nv7/16:Nv3/19:Nv3,16/23/15/15/10/15,2424,2,2,
+88835,golpe,Route22,37,9,19,2,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,33 (dano esperado)
+89501,golpe,Route22,37,9,19,2,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,33 (dano esperado)
+90209,batalha_encerrada,Route22,37,9,19,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,vitoria
+90245,passo_campo,Route22,37,9,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+90245,explorar,Route22,37,9,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,Route2; utilidade=1.0
+90315,passo_campo,Route22,37,10,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,DOWN
+90350,passo_campo,Route22,37,11,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,DOWN
+90385,passo_campo,Route22,37,12,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,DOWN
+90420,passo_campo,Route22,37,13,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,DOWN
+90455,passo_campo,Route22,37,14,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,DOWN
+90525,passo_campo,Route22,38,14,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+90560,passo_campo,Route22,39,14,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+90595,passo_campo,Route22,40,14,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+90630,passo_campo,Route22,41,14,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+90665,passo_campo,Route22,42,14,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+90735,passo_campo,Route22,42,13,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+90770,passo_campo,Route22,42,12,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+90805,passo_campo,Route22,42,11,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+90840,passo_campo,Route22,42,10,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+90875,passo_campo,Route22,42,9,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+90945,passo_campo,Route22,43,9,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+90980,passo_campo,Route22,44,9,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+91015,passo_campo,Route22,45,9,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+91050,passo_campo,Route22,46,9,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+91085,passo_campo,Route22,47,9,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+91120,passo_campo,ViridianCity,0,19,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+91120,transicao,ViridianCity,0,19,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,Route22 -> ViridianCity
+91190,passo_campo,ViridianCity,0,18,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+91225,passo_campo,ViridianCity,0,17,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+91260,passo_campo,ViridianCity,0,16,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+91330,passo_campo,ViridianCity,1,16,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+91365,passo_campo,ViridianCity,2,16,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+91400,passo_campo,ViridianCity,3,16,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+91435,passo_campo,ViridianCity,4,16,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+91470,passo_campo,ViridianCity,5,16,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+91505,passo_campo,ViridianCity,6,16,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+91575,passo_campo,ViridianCity,6,15,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+91645,passo_campo,ViridianCity,7,15,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+91680,passo_campo,ViridianCity,8,15,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+91750,passo_campo,ViridianCity,8,14,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+91785,passo_campo,ViridianCity,8,13,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+91820,passo_campo,ViridianCity,8,12,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+91855,passo_campo,ViridianCity,8,11,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+91890,passo_campo,ViridianCity,8,10,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+91925,passo_campo,ViridianCity,8,9,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+91960,passo_campo,ViridianCity,8,8,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+91995,passo_campo,ViridianCity,8,7,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+92030,passo_campo,ViridianCity,8,6,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+92065,passo_campo,ViridianCity,8,5,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+92135,passo_campo,ViridianCity,9,5,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+92170,passo_campo,ViridianCity,10,5,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+92205,passo_campo,ViridianCity,11,5,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+92240,passo_campo,ViridianCity,12,5,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+92275,passo_campo,ViridianCity,13,5,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+92310,passo_campo,ViridianCity,14,5,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+92345,passo_campo,ViridianCity,15,5,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+92380,passo_campo,ViridianCity,16,5,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+92450,replanejamento,ViridianCity,16,5,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,"ViridianCity (16, 5) RIGHT"
+92520,passo_campo,ViridianCity,15,5,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,LEFT
+92555,passo_campo,ViridianCity,14,5,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,LEFT
+92590,passo_campo,ViridianCity,13,5,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,LEFT
+92625,passo_campo,ViridianCity,12,5,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,LEFT
+92660,passo_campo,ViridianCity,11,5,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,LEFT
+92695,passo_campo,ViridianCity,10,5,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,LEFT
+92730,passo_campo,ViridianCity,9,5,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,LEFT
+92765,passo_campo,ViridianCity,8,5,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,LEFT
+92835,passo_campo,ViridianCity,8,6,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,DOWN
+92870,passo_campo,ViridianCity,8,7,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,DOWN
+92905,passo_campo,ViridianCity,8,8,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,DOWN
+92940,passo_campo,ViridianCity,8,9,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,DOWN
+92975,passo_campo,ViridianCity,8,10,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,DOWN
+93010,passo_campo,ViridianCity,8,11,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,DOWN
+93045,passo_campo,ViridianCity,8,12,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,DOWN
+93080,passo_campo,ViridianCity,8,13,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,DOWN
+93115,passo_campo,ViridianCity,8,14,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,DOWN
+93150,passo_campo,ViridianCity,8,15,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,DOWN
+93185,passo_campo,ViridianCity,8,16,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,DOWN
+93220,passo_campo,ViridianCity,8,17,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,DOWN
+93290,passo_campo,ViridianCity,9,17,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+93325,passo_campo,ViridianCity,10,17,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+93360,passo_campo,ViridianCity,11,17,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+93395,passo_campo,ViridianCity,12,17,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+93430,passo_campo,ViridianCity,13,17,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+93465,passo_campo,ViridianCity,14,17,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+93500,passo_campo,ViridianCity,15,17,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+93535,passo_campo,ViridianCity,16,17,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+93570,passo_campo,ViridianCity,17,17,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+93605,passo_campo,ViridianCity,18,17,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+93640,passo_campo,ViridianCity,19,17,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+93675,passo_campo,ViridianCity,20,17,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+93710,passo_campo,ViridianCity,21,17,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+93780,passo_campo,ViridianCity,21,16,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+93815,passo_campo,ViridianCity,21,15,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+93850,passo_campo,ViridianCity,21,14,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+93885,passo_campo,ViridianCity,21,13,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+93920,passo_campo,ViridianCity,21,12,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+93955,passo_campo,ViridianCity,21,11,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+93990,passo_campo,ViridianCity,21,10,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+94025,passo_campo,ViridianCity,21,9,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+94095,replanejamento,ViridianCity,21,9,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,"ViridianCity (21, 9) UP"
+94165,passo_campo,ViridianCity,22,9,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+98906,passo_campo,ViridianCity,22,8,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+98976,passo_campo,ViridianCity,22,7,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+99011,passo_campo,ViridianCity,22,6,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+99046,passo_campo,ViridianCity,22,5,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+99081,passo_campo,ViridianCity,22,4,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+99116,passo_campo,ViridianCity,22,3,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+99151,passo_campo,ViridianCity,22,2,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+99186,passo_campo,ViridianCity,22,1,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+99221,passo_campo,ViridianCity,22,0,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+99256,passo_campo,Route2,10,79,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+99256,transicao,Route2,10,79,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,ViridianCity -> Route2
+99256,mapa_visitado,Route2,10,79,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,Route2
+99291,passo_campo,Route2,10,78,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+99326,passo_campo,Route2,10,77,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+99361,passo_campo,Route2,10,76,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+99396,passo_campo,Route2,10,75,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+99431,passo_campo,Route2,10,74,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+99466,passo_campo,Route2,10,73,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+99501,passo_campo,Route2,10,72,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+99536,passo_campo,Route2,10,71,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+99571,passo_campo,Route2,10,70,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+99606,passo_campo,Route2,10,69,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+99641,passo_campo,Route2,10,68,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+99676,passo_campo,Route2,10,67,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+99746,passo_campo,Route2,9,67,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,LEFT
+99781,passo_campo,Route2,8,67,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,LEFT
+99816,passo_campo,Route2,7,67,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,LEFT
+99851,passo_campo,Route2,6,67,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,LEFT
+99886,passo_campo,Route2,5,67,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,LEFT
+99956,passo_campo,Route2,5,66,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+99991,passo_campo,Route2,5,65,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+100026,passo_campo,Route2,5,64,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+100061,passo_campo,Route2,5,63,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+100096,passo_campo,Route2,5,62,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+100131,passo_campo,Route2,5,61,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+100166,passo_campo,Route2,5,60,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+100236,passo_campo,Route2,6,60,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,RIGHT
+100306,passo_campo,Route2,6,59,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+100341,passo_campo,Route2,6,58,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+100376,passo_campo,Route2,6,57,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+100411,passo_campo,Route2,6,56,,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,UP
+100986,batalha_iniciada,Route2,6,56,19,4,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,selvagem
+101010,golpe,Route2,6,56,19,4,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,145 (dano esperado)
+101886,trocar,Route2,6,56,19,4,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,treinar reserva
+102185,troca_confirmada,Route2,6,56,16,,7:Nv7/16:Nv3/19:Nv3,16/23/12/15/10/15,2424,2,2,
+102575,golpe,Route2,6,56,19,4,7:Nv7/16:Nv3/19:Nv3,16/23/7/15/10/15,2424,2,2,33 (dano esperado)
+103013,golpe,Route2,6,56,19,4,7:Nv7/16:Nv3/19:Nv3,16/23/2/15/10/15,2424,2,2,33 (dano esperado)
+103751,golpe,Route2,6,56,19,4,7:Nv7/16:Nv3/19:Nv3,16/23/2/15/10/15,2424,2,2,33 (dano esperado)
+104405,golpe,Route2,6,56,19,4,7:Nv7/16:Nv3/19:Nv3,16/23/2/15/10/15,2424,2,2,33 (dano esperado)
+105749,batalha_encerrada,Route2,6,56,19,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,vitoria
+105820,passo_campo,Route2,7,56,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,RIGHT
+105890,passo_campo,Route2,6,56,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,LEFT
+105925,passo_campo,Route2,5,56,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,LEFT
+105995,passo_campo,Route2,5,57,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+106030,passo_campo,Route2,5,58,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+106065,passo_campo,Route2,5,59,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+106100,passo_campo,Route2,5,60,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+106135,passo_campo,Route2,5,61,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+106170,passo_campo,Route2,5,62,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+106205,passo_campo,Route2,5,63,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+106240,passo_campo,Route2,5,64,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+106275,passo_campo,Route2,5,65,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+106310,passo_campo,Route2,5,66,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+106345,passo_campo,Route2,5,67,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+106415,passo_campo,Route2,6,67,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,RIGHT
+106485,passo_campo,Route2,6,68,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+106520,passo_campo,Route2,6,69,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+106555,passo_campo,Route2,6,71,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+106590,passo_campo,Route2,6,72,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+106625,passo_campo,Route2,6,73,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+106660,passo_campo,Route2,6,74,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+106730,passo_campo,Route2,7,74,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,RIGHT
+106800,passo_campo,Route2,7,75,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+106835,passo_campo,Route2,7,76,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+106870,passo_campo,Route2,7,77,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+106905,passo_campo,Route2,7,78,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+106940,passo_campo,Route2,7,79,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+106975,passo_campo,ViridianCity,19,0,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+106975,transicao,ViridianCity,19,0,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,Route2 -> ViridianCity
+107045,passo_campo,ViridianCity,20,0,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,RIGHT
+107080,passo_campo,ViridianCity,21,0,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,RIGHT
+107115,passo_campo,ViridianCity,22,0,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,RIGHT
+107185,passo_campo,ViridianCity,22,1,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+107220,passo_campo,ViridianCity,22,2,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+107255,passo_campo,ViridianCity,22,3,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+107290,passo_campo,ViridianCity,22,4,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+107325,passo_campo,ViridianCity,22,5,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+107360,passo_campo,ViridianCity,22,6,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+107395,passo_campo,ViridianCity,22,7,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+107430,passo_campo,ViridianCity,22,8,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+107465,passo_campo,ViridianCity,22,9,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+107500,passo_campo,ViridianCity,22,10,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+107535,passo_campo,ViridianCity,22,11,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+107570,passo_campo,ViridianCity,22,12,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+107605,passo_campo,ViridianCity,22,13,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+107640,passo_campo,ViridianCity,22,14,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+107675,passo_campo,ViridianCity,22,15,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+107710,passo_campo,ViridianCity,22,16,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+107745,passo_campo,ViridianCity,22,17,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+107780,passo_campo,ViridianCity,22,18,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+107815,passo_campo,ViridianCity,22,19,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+107885,passo_campo,ViridianCity,23,19,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,RIGHT
+107955,passo_campo,ViridianCity,23,20,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+107990,passo_campo,ViridianCity,23,21,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+108025,passo_campo,ViridianCity,23,22,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+108060,passo_campo,ViridianCity,23,23,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+108095,passo_campo,ViridianCity,23,24,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+108130,passo_campo,ViridianCity,23,25,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+108165,passo_campo,ViridianCity,23,26,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+108200,passo_campo,ViridianCity,23,27,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,DOWN
+108270,passo_campo,ViridianCity,24,27,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,RIGHT
+108305,passo_campo,ViridianCity,25,27,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,RIGHT
+108340,passo_campo,ViridianCity,26,27,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,RIGHT
+108542,passo_campo,ViridianCity_PokemonCenter_1F,7,8,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,UP
+108542,transicao,ViridianCity_PokemonCenter_1F,7,8,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,ViridianCity -> ViridianCity_PokemonCenter_1F
+108577,passo_campo,ViridianCity_PokemonCenter_1F,7,7,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,UP
+108612,passo_campo,ViridianCity_PokemonCenter_1F,7,6,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,UP
+108647,passo_campo,ViridianCity_PokemonCenter_1F,7,5,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,UP
+108682,passo_campo,ViridianCity_PokemonCenter_1F,7,4,,,7:Nv8/16:Nv3/19:Nv3,18/25/2/15/10/15,2424,2,2,UP
+109967,cura_confirmada,ViridianCity_PokemonCenter_1F,7,4,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,25 HP restaurados
+109967,explorar,ViridianCity_PokemonCenter_1F,7,4,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,Route1; utilidade=-2.0
+110037,passo_campo,ViridianCity_PokemonCenter_1F,7,5,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+110072,passo_campo,ViridianCity_PokemonCenter_1F,7,6,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+110107,passo_campo,ViridianCity_PokemonCenter_1F,7,7,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+110142,passo_campo,ViridianCity_PokemonCenter_1F,7,8,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+110321,passo_campo,ViridianCity,26,27,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+110321,transicao,ViridianCity,26,27,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,ViridianCity_PokemonCenter_1F -> ViridianCity
+110356,passo_campo,ViridianCity,26,28,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+110391,passo_campo,ViridianCity,26,29,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+110426,passo_campo,ViridianCity,26,31,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+110461,passo_campo,ViridianCity,26,32,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+110496,passo_campo,ViridianCity,26,33,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+110531,passo_campo,ViridianCity,26,34,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+110566,passo_campo,ViridianCity,26,35,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+110636,passo_campo,ViridianCity,25,35,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,LEFT
+110706,passo_campo,ViridianCity,25,36,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+110741,passo_campo,ViridianCity,25,37,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+110776,passo_campo,ViridianCity,25,38,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+110811,passo_campo,ViridianCity,25,39,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+110846,passo_campo,Route1,13,0,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+110846,transicao,Route1,13,0,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,ViridianCity -> Route1
+110881,passo_campo,Route1,13,1,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+110916,passo_campo,Route1,13,2,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+110951,passo_campo,Route1,13,3,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+110986,passo_campo,Route1,13,4,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+111021,passo_campo,Route1,13,6,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+111056,passo_campo,Route1,13,7,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+111126,passo_campo,Route1,14,7,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,RIGHT
+111196,passo_campo,Route1,14,8,,,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,DOWN
+111783,batalha_iniciada,Route1,14,9,16,3,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,selvagem
+111807,golpe,Route1,14,9,16,3,7:Nv8/16:Nv3/19:Nv3,25/25/15/15/15/15,2424,2,2,145 (dano esperado)
+112575,trocar,Route1,14,9,16,3,7:Nv8/16:Nv3/19:Nv3,18/25/15/15/15/15,2424,2,2,treinar reserva
+112883,troca_confirmada,Route1,14,9,19,,7:Nv8/16:Nv3/19:Nv3,18/25/15/15/15/15,2424,2,2,
+113393,golpe,Route1,14,9,16,3,7:Nv8/16:Nv3/19:Nv3,18/25/15/15/15/15,2424,2,2,33 (dano esperado)
+113831,golpe,Route1,14,9,16,3,7:Nv8/16:Nv3/19:Nv3,18/25/15/15/10/15,2424,2,2,33 (dano esperado)
+114815,batalha_encerrada,Route1,14,9,16,,7:Nv8/16:Nv3/19:Nv4,18/25/15/15/12/17,2424,2,2,vitoria
+114851,passo_campo,Route1,14,9,,,7:Nv8/16:Nv3/19:Nv4,18/25/15/15/12/17,2424,2,2,DOWN
+114851,explorar,Route1,14,9,,,7:Nv8/16:Nv3/19:Nv4,18/25/15/15/12/17,2424,2,2,Route1; utilidade=0.0
+114921,passo_campo,Route1,15,9,,,7:Nv8/16:Nv3/19:Nv4,18/25/15/15/12/17,2424,2,2,RIGHT
+114991,passo_campo,Route1,15,10,,,7:Nv8/16:Nv3/19:Nv4,18/25/15/15/12/17,2424,2,2,DOWN
+115061,passo_campo,Route1,14,10,,,7:Nv8/16:Nv3/19:Nv4,18/25/15/15/12/17,2424,2,2,LEFT
+115096,passo_campo,Route1,13,10,,,7:Nv8/16:Nv3/19:Nv4,18/25/15/15/12/17,2424,2,2,LEFT
+115166,passo_campo,Route1,13,9,,,7:Nv8/16:Nv3/19:Nv4,18/25/15/15/12/17,2424,2,2,UP
+115201,passo_campo,Route1,13,8,,,7:Nv8/16:Nv3/19:Nv4,18/25/15/15/12/17,2424,2,2,UP
+115271,passo_campo,Route1,12,8,,,7:Nv8/16:Nv3/19:Nv4,18/25/15/15/12/17,2424,2,2,LEFT
+115341,passo_campo,Route1,12,7,,,7:Nv8/16:Nv3/19:Nv4,18/25/15/15/12/17,2424,2,2,UP
+115376,passo_campo,Route1,12,6,,,7:Nv8/16:Nv3/19:Nv4,18/25/15/15/12/17,2424,2,2,UP
+115446,passo_campo,Route1,11,6,,,7:Nv8/16:Nv3/19:Nv4,18/25/15/15/12/17,2424,2,2,LEFT
+115516,passo_campo,Route1,11,7,,,7:Nv8/16:Nv3/19:Nv4,18/25/15/15/12/17,2424,2,2,DOWN
+115551,passo_campo,Route1,11,8,,,7:Nv8/16:Nv3/19:Nv4,18/25/15/15/12/17,2424,2,2,DOWN
+115586,passo_campo,Route1,11,9,,,7:Nv8/16:Nv3/19:Nv4,18/25/15/15/12/17,2424,2,2,DOWN
+115656,passo_campo,Route1,12,9,,,7:Nv8/16:Nv3/19:Nv4,18/25/15/15/12/17,2424,2,2,RIGHT
+116278,batalha_iniciada,Route1,12,10,19,3,7:Nv8/16:Nv3/19:Nv4,18/25/15/15/12/17,2424,2,2,selvagem
+116302,golpe,Route1,12,10,19,3,7:Nv8/16:Nv3/19:Nv4,18/25/15/15/12/17,2424,2,2,145 (dano esperado)
+116950,trocar,Route1,12,10,19,3,7:Nv8/16:Nv3/19:Nv4,15/25/15/15/12/17,2424,2,2,treinar reserva
+117261,troca_confirmada,Route1,12,10,16,,7:Nv8/16:Nv3/19:Nv4,15/25/15/15/12/17,2424,2,2,
+117663,golpe,Route1,12,10,19,3,7:Nv8/16:Nv3/19:Nv4,15/25/10/15/12/17,2424,2,2,33 (dano esperado)
+119211,batalha_encerrada,Route1,12,10,19,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,vitoria
+119247,passo_campo,Route1,12,10,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,DOWN
+119282,passo_campo,Route1,12,11,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,DOWN
+119352,passo_campo,Route1,13,11,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,RIGHT
+119387,passo_campo,Route1,14,11,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,RIGHT
+119422,passo_campo,Route1,15,11,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,RIGHT
+119457,passo_campo,Route1,16,11,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,RIGHT
+119527,passo_campo,Route1,16,10,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+119562,passo_campo,Route1,16,9,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+119597,passo_campo,Route1,16,8,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+119632,passo_campo,Route1,16,7,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+119667,passo_campo,Route1,16,6,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+119702,passo_campo,Route1,16,5,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+119737,passo_campo,Route1,16,4,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+119772,passo_campo,Route1,16,3,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+119807,passo_campo,Route1,16,2,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+119877,passo_campo,Route1,15,2,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,LEFT
+119912,passo_campo,Route1,14,2,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,LEFT
+119947,passo_campo,Route1,13,2,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,LEFT
+120017,passo_campo,Route1,13,1,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+120052,passo_campo,Route1,13,0,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+120087,passo_campo,ViridianCity,25,39,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+120087,transicao,ViridianCity,25,39,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,Route1 -> ViridianCity
+120122,passo_campo,ViridianCity,25,38,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+120157,passo_campo,ViridianCity,25,37,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+120192,passo_campo,ViridianCity,25,36,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+120227,passo_campo,ViridianCity,25,35,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+120262,passo_campo,ViridianCity,25,34,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+120297,passo_campo,ViridianCity,25,33,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+120332,passo_campo,ViridianCity,25,32,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+120367,passo_campo,ViridianCity,25,31,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+120437,passo_campo,ViridianCity,24,31,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,LEFT
+120472,passo_campo,ViridianCity,23,31,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,LEFT
+120507,passo_campo,ViridianCity,22,31,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,LEFT
+120577,passo_campo,ViridianCity,22,30,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+120612,passo_campo,ViridianCity,22,29,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+120647,passo_campo,ViridianCity,22,28,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+120682,passo_campo,ViridianCity,22,27,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+120752,passo_campo,ViridianCity,23,27,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,RIGHT
+120787,passo_campo,ViridianCity,24,27,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,RIGHT
+120822,passo_campo,ViridianCity,25,27,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,RIGHT
+120857,passo_campo,ViridianCity,26,27,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,RIGHT
+121059,passo_campo,ViridianCity_PokemonCenter_1F,7,8,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+121059,transicao,ViridianCity_PokemonCenter_1F,7,8,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,ViridianCity -> ViridianCity_PokemonCenter_1F
+121094,passo_campo,ViridianCity_PokemonCenter_1F,7,7,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+121129,passo_campo,ViridianCity_PokemonCenter_1F,7,6,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+121164,passo_campo,ViridianCity_PokemonCenter_1F,7,5,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+121199,passo_campo,ViridianCity_PokemonCenter_1F,7,4,,,7:Nv8/16:Nv4/19:Nv4,15/25/12/17/12/17,2424,2,2,UP
+122484,cura_confirmada,ViridianCity_PokemonCenter_1F,7,4,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,20 HP restaurados
+122484,explorar,ViridianCity_PokemonCenter_1F,7,4,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,Route2; utilidade=-2.0
+122554,passo_campo,ViridianCity_PokemonCenter_1F,7,5,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,DOWN
+122589,passo_campo,ViridianCity_PokemonCenter_1F,7,6,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,DOWN
+122624,passo_campo,ViridianCity_PokemonCenter_1F,7,7,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,DOWN
+122659,passo_campo,ViridianCity_PokemonCenter_1F,7,8,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,DOWN
+122838,passo_campo,ViridianCity,26,27,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,DOWN
+122838,transicao,ViridianCity,26,27,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,ViridianCity_PokemonCenter_1F -> ViridianCity
+122908,passo_campo,ViridianCity,25,27,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,LEFT
+122943,passo_campo,ViridianCity,24,27,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,LEFT
+122978,passo_campo,ViridianCity,23,27,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,LEFT
+123048,passo_campo,ViridianCity,23,26,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123083,passo_campo,ViridianCity,23,25,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123118,passo_campo,ViridianCity,23,24,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123153,passo_campo,ViridianCity,23,23,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123188,passo_campo,ViridianCity,23,22,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123223,passo_campo,ViridianCity,23,21,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123258,passo_campo,ViridianCity,23,20,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123293,passo_campo,ViridianCity,23,19,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123363,passo_campo,ViridianCity,22,19,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,LEFT
+123433,passo_campo,ViridianCity,22,18,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123468,passo_campo,ViridianCity,22,17,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123503,passo_campo,ViridianCity,22,16,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123538,passo_campo,ViridianCity,22,15,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123573,passo_campo,ViridianCity,22,14,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123608,passo_campo,ViridianCity,22,13,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123643,passo_campo,ViridianCity,22,12,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123678,passo_campo,ViridianCity,22,11,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123713,passo_campo,ViridianCity,22,10,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123748,passo_campo,ViridianCity,22,9,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123783,passo_campo,ViridianCity,22,8,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123818,passo_campo,ViridianCity,22,7,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123853,passo_campo,ViridianCity,22,6,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123888,passo_campo,ViridianCity,22,5,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123923,passo_campo,ViridianCity,22,4,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123958,passo_campo,ViridianCity,22,3,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+123993,passo_campo,ViridianCity,22,2,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+124028,passo_campo,ViridianCity,22,1,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+124063,passo_campo,ViridianCity,22,0,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+124098,passo_campo,Route2,10,79,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+124098,transicao,Route2,10,79,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,ViridianCity -> Route2
+124133,passo_campo,Route2,10,78,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+124168,passo_campo,Route2,10,77,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+124203,passo_campo,Route2,10,76,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+124238,passo_campo,Route2,10,75,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+124273,passo_campo,Route2,10,74,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+124308,passo_campo,Route2,10,73,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+124343,passo_campo,Route2,10,72,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+124378,passo_campo,Route2,10,71,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+124413,passo_campo,Route2,10,70,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+124448,passo_campo,Route2,10,69,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+124483,passo_campo,Route2,10,68,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+124518,passo_campo,Route2,10,67,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+124588,passo_campo,Route2,9,67,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,LEFT
+124623,passo_campo,Route2,8,67,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,LEFT
+124658,passo_campo,Route2,7,67,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,LEFT
+124693,passo_campo,Route2,6,67,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,LEFT
+124728,passo_campo,Route2,5,67,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,LEFT
+124798,passo_campo,Route2,5,66,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+124833,passo_campo,Route2,5,65,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+124868,passo_campo,Route2,5,64,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+124903,passo_campo,Route2,5,63,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+124938,passo_campo,Route2,5,62,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+124973,passo_campo,Route2,5,61,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+125008,passo_campo,Route2,5,60,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+125078,passo_campo,Route2,6,60,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,RIGHT
+125113,passo_campo,Route2,7,60,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,RIGHT
+125183,passo_campo,Route2,7,59,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+125218,passo_campo,Route2,7,58,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+125253,passo_campo,Route2,7,57,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,UP
+125323,passo_campo,Route2,8,57,,,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,RIGHT
+125898,batalha_iniciada,Route2,8,57,16,3,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,selvagem
+125922,golpe,Route2,8,57,16,3,7:Nv8/16:Nv4/19:Nv4,25/25/17/17/17/17,2424,2,2,145 (dano esperado)
+126570,trocar,Route2,8,57,16,3,7:Nv8/16:Nv4/19:Nv4,22/25/17/17/17/17,2424,2,2,treinar reserva
+126890,troca_confirmada,Route2,8,57,19,,7:Nv8/16:Nv4/19:Nv4,22/25/17/17/17/17,2424,2,2,
+127292,golpe,Route2,8,57,16,3,7:Nv8/16:Nv4/19:Nv4,22/25/17/17/12/17,2424,2,2,33 (dano esperado)
+127874,golpe,Route2,8,57,16,3,7:Nv8/16:Nv4/19:Nv4,22/25/17/17/1/17,2424,2,2,33 (dano esperado)
+128582,batalha_encerrada,Route2,8,57,16,,7:Nv8/16:Nv4/19:Nv4,22/25/17/17/1/17,2424,2,2,vitoria
+128653,passo_campo,Route2,8,56,,,7:Nv8/16:Nv4/19:Nv4,22/25/17/17/1/17,2424,2,2,UP
+128653,fim,Route2,8,56,,,7:Nv8/16:Nv4/19:Nv4,22/25/17/17/1/17,2424,2,2,

@@ -1,0 +1,5 @@
+inicial,resultado,quadros,mapas_visitados,batalhas,vitorias,derrotas,fugas,curas,compras,tentativas_captura,capturas,trocas_voluntarias,substituicoes_obrigatorias,equipe,erro
+bulbasaur,ok,137452,10,15,11,1,0,5,1,5,3,10,4,1:Nv8/16:Nv2/19:Nv3/56:Nv3,
+charmander,ok,119887,10,15,13,0,0,4,1,5,2,6,0,4:Nv9/19:Nv3/16:Nv4,
+squirtle,ok,128653,10,15,12,1,0,4,1,3,2,9,1,7:Nv8/16:Nv4/19:Nv4,
+pikachu,ok,112692,10,16,13,0,0,3,1,4,3,6,1,25:Nv7/19:Nv4/21:Nv3/16:Nv3,

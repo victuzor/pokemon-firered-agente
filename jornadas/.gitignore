@@ -1,0 +1,10 @@
+/local/
+/.venv/
+__pycache__/
+*.py[cod]
+*.gba
+*.dll
+*.sav
+*.ss?
+*.state
+~$*.docx

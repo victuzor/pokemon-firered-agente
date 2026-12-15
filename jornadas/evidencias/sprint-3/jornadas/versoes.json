@@ -1,0 +1,16 @@
+{
+  "sha256": {
+    "original": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+    "mgba_libretro": "ac616205c797cb7e43f7de6ee708a00593b3c1568989c04bb0dea95e724d0306",
+    "pikachu": "93ea72ad265aa7942c7c4e7a6bc970f708b32443af546aa647e55fdd27395a71"
+  },
+  "iniciais": [
+    "bulbasaur",
+    "charmander",
+    "squirtle",
+    "pikachu"
+  ],
+  "encontros_alvo_apos_pokedex": null,
+  "limite_quadros": 2200000,
+  "origem": "jogo_novo"
+}

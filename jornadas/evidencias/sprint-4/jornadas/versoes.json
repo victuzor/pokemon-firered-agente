@@ -1,0 +1,31 @@
+{
+  "sha256": {
+    "original": "3d0c79f1627022e18765766f6cb5ea067f6b5bf7dca115552189ad65a5c3a8ac",
+    "mgba_libretro": "ac616205c797cb7e43f7de6ee708a00593b3c1568989c04bb0dea95e724d0306",
+    "pikachu": "93ea72ad265aa7942c7c4e7a6bc970f708b32443af546aa647e55fdd27395a71"
+  },
+  "origem": "jogo_novo",
+  "limite_quadros": 2200000,
+  "variacoes_espera_quarto": {
+    "v1": 0,
+    "v2": 113,
+    "v3": 271
+  },
+  "memoria": {
+    "com": true,
+    "sem": false
+  },
+  "iniciais": [
+    "bulbasaur",
+    "charmander",
+    "squirtle",
+    "pikachu"
+  ],
+  "partidas_planejadas": 24,
+  "commit_protocolo": "b15134d",
+  "commits_correcao_interface": [
+    "67c48ab",
+    "1402c54"
+  ],
+  "reexecucoes_tecnicas": 3
+}

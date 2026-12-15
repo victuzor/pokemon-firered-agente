@@ -1,0 +1,5 @@
+inicial,tipo_teste,quadro,especie_id,hp,hp_maximo,nivel,dinheiro,pokebolas,em_batalha,primeiro_passo_no_lab
+bulbasaur,reproducao_da_abertura,10881,1,20,20,5,3000,0,0,DOWN
+charmander,reproducao_da_abertura,10899,4,19,19,5,3000,0,0,DOWN
+squirtle,reproducao_da_abertura,10854,7,19,19,5,3000,0,0,DOWN
+pikachu,reproducao_da_abertura,10539,25,19,19,5,3000,0,0,DOWN
